@@ -14,7 +14,19 @@ export type Channel = {
   render: (items: FeedItem[]) => string;
   /** Who reads it, for docs and the admin. */
   label: string;
+  /** Social catalogs: links are tagged as social traffic in GA (others as shopping). */
+  social?: boolean;
 };
+
+/** UTM tags so GA shows which feed a visit came from (utm_source = channel name). */
+function tagged(items: FeedItem[], channel: Channel): FeedItem[] {
+  const utm = new URLSearchParams({
+    utm_source: channel.name,
+    utm_medium: channel.social ? "social" : "product_feed",
+    utm_campaign: channel.social ? "catalog" : "shopping_feed",
+  });
+  return items.map((i) => ({ ...i, link: `${i.link}${i.link.includes("?") ? "&" : "?"}${utm}` }));
+}
 
 const rss = (shipping: boolean) => (items: FeedItem[]) => googleRss(items, { shipping });
 
@@ -22,9 +34,9 @@ export const CHANNELS: Channel[] = [
   { name: "google-merchant", ext: "xml", locale: "en", render: rss(true), label: "Google Merchant Center" },
   { name: "microsoft", ext: "xml", locale: "en", render: rss(true), label: "Microsoft Merchant Center (Bing Shopping)" },
   { name: "microsoft", ext: "txt", locale: "en", render: microsoftTsv, label: "Microsoft Merchant Center, tab-separated" },
-  { name: "meta", ext: "xml", locale: "en", render: (items) => googleRss(metaItems(items), { shipping: false }), label: "Meta Commerce Manager (Facebook / Instagram; in-stock, unaltered, no exotic skins)" },
-  { name: "pinterest", ext: "xml", locale: "en", render: (items) => googleRss(pinterestItems(items), { shipping: false }), label: "Pinterest Catalogs (in-stock, unaltered pieces only)" },
-  { name: "tiktok", ext: "xml", locale: "en", render: rss(false), label: "TikTok Catalog" },
+  { name: "meta", ext: "xml", locale: "en", render: (items) => googleRss(metaItems(items), { shipping: false }), label: "Meta Commerce Manager (Facebook / Instagram; in-stock, unaltered, no exotic skins)", social: true },
+  { name: "pinterest", ext: "xml", locale: "en", render: (items) => googleRss(pinterestItems(items), { shipping: false }), label: "Pinterest Catalogs (in-stock, unaltered pieces only)", social: true },
+  { name: "tiktok", ext: "xml", locale: "en", render: rss(false), label: "TikTok Catalog", social: true },
   { name: "lyst", ext: "xml", locale: "en", render: rss(false), label: "Lyst" },
   { name: "connexity", ext: "tsv", locale: "en", render: connexityTsv, label: "Connexity (US comparison shopping)" },
   { name: "kelkoo-de", ext: "xml", locale: "de", render: rss(false), label: "Kelkoo Germany (EUR)" },
@@ -52,5 +64,5 @@ export async function buildFeed(channel: Channel): Promise<string> {
     cache.set(channel.locale, items);
     items.finally(() => setTimeout(() => cache.delete(channel.locale), 60_000));
   }
-  return channel.render(await items);
+  return channel.render(tagged(await items, channel));
 }

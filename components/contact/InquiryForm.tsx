@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 
 import { submitInquiry } from "@/lib/actions/inquiries";
+import { track } from "@/lib/analytics";
 import type { Dictionary } from "@/lib/i18n/dictionaries/en";
 import { DIAL_CODES, MAIN_MARKETS, TEXT_COUNTRIES, countryFlag } from "@/lib/phone";
 import { cn } from "@/lib/utils";
@@ -150,6 +151,7 @@ export function InquiryForm({
       setError(result.error);
       return;
     }
+    track("generate_lead", { form: purchase ? "purchase_request" : "inquiry", item_id: product?.id, contact_method: reach });
     // "Mrs Smith" with a title, otherwise the first name.
     const parts = name.split(/\s+/);
     const greet = title ? `${title} ${parts.length > 1 ? parts[parts.length - 1] : parts[0]}` : parts[0];

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 
+import { track } from "@/lib/analytics";
 import { subscribe } from "@/lib/actions/newsletter";
 import { cn } from "@/lib/utils";
 
@@ -21,6 +22,7 @@ export function SubscribeForm({
     setState("sending");
     const result = await subscribe(String(new FormData(e.currentTarget).get("email") ?? ""));
     setState(result.error ? "error" : "done");
+    if (!result.error) track("sign_up", { method: "newsletter" });
   }
 
   if (state === "done") return <p className={cn("text-sm text-[var(--gold)]", className)}>{labels.thanks}</p>;

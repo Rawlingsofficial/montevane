@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useId, useState } from "react";
 
+import { track } from "@/lib/analytics";
 import { joinWaitlist } from "@/lib/actions/waitlist";
 import { cn } from "@/lib/utils";
 
@@ -22,6 +23,7 @@ export function Waitlist({ item, productId = "", labels, className }: { item: st
     const email = String(new FormData(e.currentTarget).get("email") ?? "");
     const result = await joinWaitlist({ email, item, productId, path });
     setState(result.error ? "error" : "done");
+    if (!result.error) track("join_waitlist", { item_id: productId });
   }
 
   return (
