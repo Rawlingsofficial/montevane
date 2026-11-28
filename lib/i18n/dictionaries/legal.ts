@@ -23,7 +23,7 @@ type Legal = {
 export const LEGAL: Record<Locale, Legal> = {
   en: {
     nav: "Legal",
-    metaTitle: "Legal Information — Montevane LLC | Montévane",
+    metaTitle: "Legal Information — Montevane LLC",
     metaDescription: "Montévane is run by Montevane LLC, 4000 NE 1st Avenue, Miami, FL 33137, USA. An independent reseller, not affiliated with Hermès, Rolex or any other brand we sell.",
     title: "Legal Information",
     companyTitle: "Company",
@@ -41,7 +41,7 @@ export const LEGAL: Record<Locale, Legal> = {
   },
   de: {
     nav: "Impressum",
-    metaTitle: "Impressum — Montevane LLC | Montévane",
+    metaTitle: "Impressum — Montevane LLC",
     metaDescription: "Montévane wird von der Montevane LLC betrieben, 4000 NE 1st Avenue, Miami, FL 33137, USA. Ein unabhängiger Händler, nicht verbunden mit Hermès, Rolex oder anderen Marken.",
     title: "Impressum",
     companyTitle: "Unternehmen",
@@ -59,7 +59,7 @@ export const LEGAL: Record<Locale, Legal> = {
   },
   uz: {
     nav: "Huquqiy ma'lumot",
-    metaTitle: "Huquqiy ma'lumot — Montevane LLC | Montévane",
+    metaTitle: "Huquqiy ma'lumot — Montevane LLC",
     metaDescription: "Montévane'ni Montevane LLC boshqaradi: 4000 NE 1st Avenue, Miami, FL 33137, AQSh. Mustaqil sotuvchi, Hermès, Rolex yoki boshqa brendlar bilan bog'liq emas.",
     title: "Huquqiy ma'lumot",
     companyTitle: "Kompaniya",
