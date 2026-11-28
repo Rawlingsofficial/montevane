@@ -62,6 +62,7 @@ async function entries(): Promise<Entry[]> {
     { path: "/sell", priority: 0.6 },
     { path: "/about", priority: 0.5 },
     { path: "/privacy", priority: 0.2 },
+    { path: "/legal", priority: 0.2 },
     // Journal articles are English-only.
     { path: "/journal", priority: 0.5, locales: [DEFAULT_LOCALE] },
     ...TOPICS.filter((t) => publishedPosts().some((p) => p.cluster === t.id)).map((t) => ({ path: `/journal/topic/${t.id}`, priority: 0.4, locales: [DEFAULT_LOCALE] as const })),

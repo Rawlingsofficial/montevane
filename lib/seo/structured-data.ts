@@ -1,7 +1,7 @@
 import { displayPrice } from "@/lib/catalog/pricing";
 import type { ContactChannels, StoreProduct } from "@/lib/data/catalog";
 import { siteUrl, type Locale } from "@/lib/i18n/config";
-import { MAPS_URL, SITE_NAME as BRAND, STORE_ADDRESS, STORE_LOCATIONS } from "@/lib/constants";
+import { LEGAL_NAME, MAPS_URL, SITE_NAME as BRAND, STORE_ADDRESS, STORE_LOCATIONS } from "@/lib/constants";
 import { REGION_COUNTRIES, shippingRates, type Region } from "@/lib/catalog/shipping";
 import { SITE_NAME, absoluteUrl } from "@/lib/seo/metadata";
 
@@ -46,6 +46,7 @@ export function organizationLd(channels: ContactChannels) {
     "@type": ["Organization", "Store"],
     "@id": `${siteUrl()}/#organization`,
     name: SITE_NAME,
+    legalName: LEGAL_NAME,
     url: siteUrl(),
     logo: `${siteUrl()}/images/web_optimized/logo_montevane_full.webp`,
     image: `${siteUrl()}/images/gallery/share.webp`,

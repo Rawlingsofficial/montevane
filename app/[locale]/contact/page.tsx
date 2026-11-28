@@ -6,7 +6,7 @@ import { InquiryForm } from "@/components/contact/InquiryForm";
 import { OwnPhotos } from "@/components/common/OwnPhotos";
 import { VisitBoutique } from "@/components/common/VisitBoutique";
 import { GIFTING } from "@/lib/catalog/ours";
-import { SHOWN_LOCATIONS, SITE_NAME, cityLine } from "@/lib/constants";
+import { STORE_LOCATIONS, SITE_NAME, cityLine } from "@/lib/constants";
 import { getContactChannels, getStoreProfile } from "@/lib/data/catalog";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { resolveLocale } from "@/lib/i18n/server";
@@ -37,7 +37,7 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
           </div>
           <p className="mt-8 text-sm leading-relaxed text-muted-foreground">{t.payment.note}</p>
           <div className="mt-12 border-t border-border pt-10">
-            <VisitBoutique locale={locale} profile={profile} withMonaco />
+            <VisitBoutique locale={locale} profile={profile} />
           </div>
         </div>
 
@@ -50,9 +50,9 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
       <OwnPhotos eyebrow={t.ours.giftEyebrow} title={t.ours.giftTitle} body={t.ours.giftBody} photos={GIFTING} className="pt-0" />
 
       <section aria-label={t.contact.visit} className="mx-auto max-w-6xl px-6 pb-24 lg:px-10">
-        <div className="grid gap-6 lg:grid-cols-2">
-          {SHOWN_LOCATIONS.map((l) => (
-            <div key={l.city} className="relative aspect-[4/3] w-full overflow-hidden border border-border bg-[var(--ivory)]">
+        <div className={`grid gap-6 ${STORE_LOCATIONS.length > 1 ? "lg:grid-cols-2" : ""}`}>
+          {STORE_LOCATIONS.map((l) => (
+            <div key={l.city} className="relative aspect-[4/3] w-full overflow-hidden border lg:aspect-[21/9] border-border bg-[var(--ivory)]">
               <iframe
                 src={l.embedUrl}
                 title={`${SITE_NAME} ${l.city} — ${l.street}, ${cityLine(l)}`}

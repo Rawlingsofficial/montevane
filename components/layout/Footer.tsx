@@ -4,9 +4,10 @@ import Link from "next/link";
 
 import { PaymentMethods } from "@/components/common/PaymentMethods";
 import { SubscribeForm } from "@/components/common/SubscribeForm";
-import { SHOWN_LOCATIONS, SITE_NAME, cityLine } from "@/lib/constants";
+import { LEGAL_NAME, SITE_NAME, STORE_LOCATIONS, cityLine } from "@/lib/constants";
 import { getCategories, type ContactChannels } from "@/lib/data/catalog";
 import { getDictionary, localePath, type Locale } from "@/lib/i18n";
+import { LEGAL } from "@/lib/i18n/dictionaries/legal";
 import { LOGO } from "@/lib/images";
 
 const ICON = "size-[18px]";
@@ -64,6 +65,7 @@ export async function Footer({ locale, channels }: { locale: Locale; channels: C
     { label: SELL[locale].nav, href: href("/sell") },
     { label: t.nav.about, href: href("/about") },
     { label: t.nav.privacy, href: href("/privacy") },
+    { label: LEGAL[locale].nav, href: href("/legal") },
   ];
 
   const socials = [
@@ -133,7 +135,7 @@ export async function Footer({ locale, channels }: { locale: Locale; channels: C
           <div>
             <p className="text-xs tracking-[0.15em] text-white/60 uppercase">{t.footer.locations}</p>
             <div className="mt-4 space-y-5">
-              {SHOWN_LOCATIONS.map((l) => (
+              {STORE_LOCATIONS.map((l) => (
                 <div key={l.city}>
                   <address className="font-heading text-lg leading-snug font-light text-white/80 not-italic">
                     {SITE_NAME} {l.city}
@@ -158,9 +160,12 @@ export async function Footer({ locale, channels }: { locale: Locale; channels: C
 
         <div className="mt-16 space-y-6 border-t border-white/10 pt-8">
           <PaymentMethods label={t.ui.weAccept} tone="dark" />
-          <p className="text-xs text-white/50">
-            © {new Date().getFullYear()} {SITE_NAME}. {t.footer.rights}
-          </p>
+          <div className="space-y-1.5 text-xs text-white/50">
+            <p>
+              © {new Date().getFullYear()} {LEGAL_NAME}. {t.footer.rights}
+            </p>
+            <p>{LEGAL[locale].footerNote}</p>
+          </div>
         </div>
       </div>
     </footer>
