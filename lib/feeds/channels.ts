@@ -30,8 +30,19 @@ function tagged(items: FeedItem[], channel: Channel): FeedItem[] {
 
 const rss = (shipping: boolean) => (items: FeedItem[]) => googleRss(items, { shipping });
 
+/**
+ * Google Shopping, grown by hand: only these SKUs are listed (new Merchant Center
+ * account, Dec 2026). Add SKUs here a few at a time once the account is approved.
+ */
+export const GOOGLE_SHOPPING_SKUS = [
+  "MV-H324", "MV-H352", "MV-H346", // Twilly pairs
+  "MV-H365", "MV-H371", "MV-H375", // silk scarves 45 / 90
+  "MV-H299", // Pegase Rodeo charm PM
+];
+
 export const CHANNELS: Channel[] = [
   { name: "google-merchant", ext: "xml", locale: "en", render: rss(true), label: "Google Merchant Center" },
+  { name: "google-shopping", ext: "xml", locale: "en", render: (items) => googleRss(items.filter((i) => GOOGLE_SHOPPING_SKUS.includes(i.id)), { shipping: true }), label: "Google Merchant Center (new account: hand-picked SKUs only)" },
   { name: "microsoft", ext: "xml", locale: "en", render: rss(true), label: "Microsoft Merchant Center (Bing Shopping)" },
   { name: "microsoft", ext: "txt", locale: "en", render: microsoftTsv, label: "Microsoft Merchant Center, tab-separated" },
   { name: "meta", ext: "xml", locale: "en", render: (items) => googleRss(metaItems(items), { shipping: false }), label: "Meta Commerce Manager (Facebook / Instagram; in-stock, unaltered, no exotic skins)", social: true },
