@@ -111,7 +111,7 @@ const en = {
   },
   why: [
     { title: "Authenticity Guarantee", description: "Every piece is verified by our specialists before it is listed. Full refund if any item fails a third-party check." },
-    { title: "14-Day Returns", description: "Changed your mind? Return any piece within 14 days of delivery, unworn and complete, for a refund." },
+    { title: "Free 14-Day Returns", description: "Changed your mind? Return any piece within 14 days of delivery, unworn and complete, for a refund. Return shipping is free." },
     { title: "Miami · Monaco · Worldwide", description: "Visit our Miami boutique at 4000 NE 1st Avenue, or buy from anywhere — Monaco included — with fully insured, tracked delivery." },
     { title: "Personal Concierge", description: "Ask us for any Birkin, Kelly or rare watch — we source special orders and exotics on request." },
   ],
@@ -316,7 +316,7 @@ const en = {
       enquireOr: "Or contact us by",
       shippingReturns: "Shipping & Returns",
       shippingReturnsBody:
-        "We arrange every delivery ourselves: insured express, tracked, with signature on delivery, worldwide. It is complimentary on orders over $5,000 (smaller orders from $45), and pieces over $100,000 travel by secure courier, arranged personally. Pieces marked Available leave within a few business days; pieces marked Ships in 14 days are sourced to order and ship within 14 days. Import duties, where they apply, are paid by the buyer and confirmed before you pay. Returns are accepted within 14 days of delivery, unworn and complete, and refunds go back to the same account the payment came from.",
+        "We arrange every delivery ourselves: insured express, tracked, with signature on delivery, worldwide. It is complimentary on orders over $5,000 (smaller orders from $45), and pieces over $100,000 travel by secure courier, arranged personally. Pieces marked Available leave within a few business days; pieces marked Ships in 14 days are sourced to order and ship within 14 days. Import duties, where they apply, are paid by the buyer and confirmed before you pay. Returns are accepted within 14 days of delivery, unworn and complete, with free insured return shipping, and refunds go back to the same account the payment came from.",
       specifications: "Specifications",
       groups: { overview: "Overview", case: "Case & Bezel", dial: "Dial", bracelet: "Bracelet", movement: "Movement", stones: "Stones & Metal", details: "Details" } as Record<string, string>,
       gallery: { open: "Open image {n} full screen", close: "Close", prev: "Previous image", next: "Next image", show: "Show image {n}" },
@@ -340,19 +340,19 @@ const en = {
         { q: "What does “Ships in 14 days” mean?", a: "The watch is sourced to order. Once you confirm, we secure it, verify it and ship it within 14 days. Watches marked Available leave within a few business days." },
         { q: "Do the watches come with box and papers?", a: "Where a watch has its original box and papers, they are listed in its specifications. If a detail matters to you and is not listed, ask us before you buy and we will confirm it in writing." },
         { q: "How is my watch shipped?", a: "We arrange it ourselves: insured express, tracked, with signature on delivery, worldwide, and complimentary on every watch over $5,000. Pieces over $100,000 travel by secure courier. Import VAT and duties, where they apply, are paid by the buyer; we confirm them before you pay." },
-        { q: "Can I return a watch?", a: "Yes, within 14 days of delivery, unworn and complete as received. The refund goes back to the same account the payment came from." },
+        { q: "Can I return a watch?", a: "Yes, within 14 days of delivery, unworn and complete as received. Return shipping is free. The refund goes back to the same account the payment came from." },
       ],
       jewelry: [
         { q: "Are the diamonds natural and certified?", a: "Each listing states the stones, their weight and any certificate (for example GIA) with its number. Every piece is verified by our specialists before it ships." },
         { q: "What if the ring size is not mine?", a: "The size is listed on each ring where known. Ask us before you order and we will tell you what is possible for that piece." },
         { q: "How is jewelry shipped?", a: "Insured express, tracked, with signature on delivery, worldwide, and complimentary on orders over $5,000 (smaller orders from $45). Import VAT and duties may apply in your country; we confirm them before you pay." },
-        { q: "Can I return a piece?", a: "Yes, within 14 days of delivery, unworn and complete as received. The refund goes back to the same account the payment came from." },
+        { q: "Can I return a piece?", a: "Yes, within 14 days of delivery, unworn and complete as received. Return shipping is free. The refund goes back to the same account the payment came from." },
       ],
       hermes: [
         { q: "Is every Hermès piece authentic?", a: "Yes. Every piece is verified by our authentication specialists before it ships. If it ever fails an independent third-party check, we refund the full price." },
         { q: "Is the bag new or pre-owned?", a: "Each listing states its condition. If you would like more photos or a video of a specific piece, message us and we will send them." },
         { q: "How do I pay?", a: "Press Buy now on the piece and we send you a secure payment link; card and bank wire are also available." },
-        { q: "Can I return a bag?", a: "Yes, within 14 days of delivery, unused and complete with everything it came with. The refund goes back to the same account the payment came from." },
+        { q: "Can I return a bag?", a: "Yes, within 14 days of delivery, unused and complete with everything it came with. Return shipping is free. The refund goes back to the same account the payment came from." },
       ],
     },
   },
@@ -393,7 +393,7 @@ const en = {
       },
       {
         title: "4. 14-day returns",
-        body: "Contact us within 14 days of delivery to return a piece for a refund. It must come back unworn and complete — tags, accessories and packaging as received. We arrange insured return shipping, and once the piece is received and checked, the refund is sent back to the same account the payment came from — bank account, crypto wallet or digital wallet — for your security, within 7 days.",
+        body: "Contact us within 14 days of delivery to return a piece for a refund. It must come back unworn and complete — tags, accessories and packaging as received. Return shipping is free: we send you a prepaid, insured label. Once the piece is received and checked, the refund is sent back to the same account the payment came from — bank account, crypto wallet or digital wallet — for your security, within 7 days.",
       },
       {
         title: "Duties & taxes",

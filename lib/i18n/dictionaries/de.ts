@@ -107,7 +107,7 @@ const de: Dictionary = {
   },
   why: [
     { title: "Echtheitsgarantie", description: "Jedes Stück wird vor dem Angebot von unseren Experten geprüft. Volle Rückerstattung, falls ein Stück eine Drittprüfung nicht besteht." },
-    { title: "14 Tage Rückgabe", description: "Jedes Stück innerhalb von 14 Tagen nach Lieferung zurückgeben – ungetragen und vollständig." },
+    { title: "Kostenlose Rückgabe in 14 Tagen", description: "Jedes Stück innerhalb von 14 Tagen nach Lieferung zurückgeben – ungetragen und vollständig. Der Rückversand ist kostenlos." },
     { title: "Miami · Monaco · Weltweit", description: "Besuchen Sie unsere Boutique in Miami (4000 NE 1st Avenue) oder kaufen Sie von überall – auch in Monaco – mit voll versichertem, verfolgbarem Versand." },
     { title: "Persönlicher Concierge", description: "Fragen Sie nach jeder Birkin, Kelly oder seltenen Uhr – wir finden Sonderanfertigungen und Exoten." },
   ],
@@ -307,7 +307,7 @@ const de: Dictionary = {
       enquireOr: "Oder kontaktieren Sie uns per",
       shippingReturns: "Versand & Rückgabe",
       shippingReturnsBody:
-        "Wir organisieren jede Lieferung selbst: versicherter Expressversand mit Sendungsverfolgung, Zustellung gegen Unterschrift, weltweit. Kostenlos ab 5.000 $ (kleinere Bestellungen ab 45 $); Stücke über 100.000 $ reisen per Sicherheitskurier, persönlich abgestimmt. Stücke mit „Verfügbar“ gehen innerhalb weniger Werktage raus; Stücke mit „Lieferung in 14 Tagen“ beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen. Etwaige Einfuhrabgaben trägt der Käufer; wir nennen sie vor der Zahlung. Rückgaben innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig; die Erstattung geht auf das Konto, von dem bezahlt wurde.",
+        "Wir organisieren jede Lieferung selbst: versicherter Expressversand mit Sendungsverfolgung, Zustellung gegen Unterschrift, weltweit. Kostenlos ab 5.000 $ (kleinere Bestellungen ab 45 $); Stücke über 100.000 $ reisen per Sicherheitskurier, persönlich abgestimmt. Stücke mit „Verfügbar“ gehen innerhalb weniger Werktage raus; Stücke mit „Lieferung in 14 Tagen“ beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen. Etwaige Einfuhrabgaben trägt der Käufer; wir nennen sie vor der Zahlung. Rückgaben innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig, mit kostenlosem versichertem Rückversand; die Erstattung geht auf das Konto, von dem bezahlt wurde.",
       specifications: "Technische Daten",
       groups: { overview: "Überblick", case: "Gehäuse & Lünette", dial: "Zifferblatt", bracelet: "Armband", movement: "Uhrwerk", stones: "Steine & Metall", details: "Details" } as Record<string, string>,
       gallery: { open: "Bild {n} im Vollbild öffnen", close: "Schließen", prev: "Vorheriges Bild", next: "Nächstes Bild", show: "Bild {n} anzeigen" },
@@ -331,19 +331,19 @@ const de: Dictionary = {
         { q: "Was bedeutet „Lieferung in 14 Tagen“?", a: "Die Uhr wird auf Bestellung beschafft. Nach Ihrer Bestätigung sichern und prüfen wir sie und versenden sie innerhalb von 14 Tagen. Uhren mit „Verfügbar“ gehen innerhalb weniger Werktage raus." },
         { q: "Haben die Uhren Box und Papiere?", a: "Wenn eine Uhr Originalbox und -papiere hat, steht das in den technischen Daten. Fehlt eine Angabe, die Ihnen wichtig ist, fragen Sie vor dem Kauf – wir bestätigen es schriftlich." },
         { q: "Wie wird die Uhr versendet?", a: "Wir organisieren den Versand selbst: versicherter Expressversand mit Sendungsverfolgung und Zustellung gegen Unterschrift, weltweit – kostenlos für jede Uhr über 5.000 $. Stücke über 100.000 $ reisen per Sicherheitskurier. Etwaige Einfuhrumsatzsteuer und Zölle trägt der Käufer; wir nennen sie vor der Zahlung." },
-        { q: "Kann ich eine Uhr zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
+        { q: "Kann ich eine Uhr zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig. Der Rückversand ist kostenlos. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
       ],
       jewelry: [
         { q: "Sind die Diamanten natürlich und zertifiziert?", a: "Jedes Angebot nennt die Steine, ihr Gewicht und ein etwaiges Zertifikat (z. B. GIA) mit Nummer. Jedes Stück wird vor dem Versand von unseren Spezialisten geprüft." },
         { q: "Was, wenn die Ringgröße nicht passt?", a: "Die Größe steht bei jedem Ring, sofern bekannt. Fragen Sie uns vor der Bestellung, was bei diesem Stück möglich ist." },
         { q: "Wie wird Schmuck versendet?", a: "Versicherter Expressversand mit Sendungsverfolgung und Zustellung gegen Unterschrift, weltweit; kostenlos ab 5.000 $ (kleinere Bestellungen ab 45 $). Einfuhrumsatzsteuer und Zölle können anfallen; wir nennen sie vor der Zahlung." },
-        { q: "Kann ich ein Stück zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
+        { q: "Kann ich ein Stück zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig. Der Rückversand ist kostenlos. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
       ],
       hermes: [
         { q: "Ist jedes Hermès-Stück echt?", a: "Ja. Jedes Stück wird vor dem Versand von unseren Authentifizierungsspezialisten geprüft. Besteht es eine unabhängige Prüfung nicht, erstatten wir den vollen Preis." },
         { q: "Ist die Tasche neu oder gebraucht?", a: "Der Zustand steht in jedem Angebot. Möchten Sie mehr Fotos oder ein Video eines Stücks, schreiben Sie uns." },
         { q: "Wie bezahle ich?", a: "Klicken Sie beim Stück auf „Jetzt kaufen“ – wir senden Ihnen einen sicheren Zahlungslink; Karte und Überweisung sind ebenfalls möglich." },
-        { q: "Kann ich eine Tasche zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, unbenutzt und vollständig mit allem Zubehör. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
+        { q: "Kann ich eine Tasche zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, unbenutzt und vollständig mit allem Zubehör. Der Rückversand ist kostenlos. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
       ],
     },
   },
@@ -384,7 +384,7 @@ const de: Dictionary = {
       },
       {
         title: "4. 14 Tage Rückgabe",
-        body: "Melden Sie sich innerhalb von 14 Tagen nach Lieferung, um ein Stück gegen Erstattung zurückzugeben. Es muss ungetragen und vollständig zurückkommen – mit Etiketten, Zubehör und Verpackung. Wir organisieren den versicherten Rückversand; nach Eingang und Prüfung geht die Erstattung zu Ihrer Sicherheit auf dasselbe Konto zurück, von dem die Zahlung kam – Bankkonto, Krypto-Wallet oder digitale Wallet – innerhalb von 7 Tagen.",
+        body: "Melden Sie sich innerhalb von 14 Tagen nach Lieferung, um ein Stück gegen Erstattung zurückzugeben. Es muss ungetragen und vollständig zurückkommen – mit Etiketten, Zubehör und Verpackung. Der Rückversand ist kostenlos: Wir schicken Ihnen ein vorausbezahltes, versichertes Versandetikett; nach Eingang und Prüfung geht die Erstattung zu Ihrer Sicherheit auf dasselbe Konto zurück, von dem die Zahlung kam – Bankkonto, Krypto-Wallet oder digitale Wallet – innerhalb von 7 Tagen.",
       },
       {
         title: "Zölle & Steuern",

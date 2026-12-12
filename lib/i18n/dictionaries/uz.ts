@@ -108,7 +108,7 @@ const uz: Dictionary = {
   },
   why: [
     { title: "Haqiqiylik kafolati", description: "Har bir buyum sotuvdan oldin mutaxassislarimiz tomonidan tekshiriladi. Uchinchi tomon tekshiruvidan o'tmasa – to'liq pul qaytariladi." },
-    { title: "14 kun ichida qaytarish", description: "Har qanday buyumni yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qaytarishingiz mumkin." },
+    { title: "14 kun ichida bepul qaytarish", description: "Har qanday buyumni yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qaytarishingiz mumkin. Qaytarib yuborish bepul." },
     { title: "Mayami · Monako · Butun dunyo", description: "Mayamidagi butikimizga (4000 NE 1st Avenue) keling yoki istalgan joydan — Monakodan ham — to'liq sug'urtalangan, kuzatiladigan yetkazib berish bilan xarid qiling." },
     { title: "Shaxsiy konsyerj", description: "Istalgan Birkin, Kelly yoki noyob soatni so'rang – maxsus buyurtma va ekzotiklarni topib beramiz." },
   ],
@@ -308,7 +308,7 @@ const uz: Dictionary = {
       enquireOr: "Yoki biz bilan bog'laning",
       shippingReturns: "Yetkazish va qaytarish",
       shippingReturnsBody:
-        "Har bir yetkazib berishni o'zimiz tashkil qilamiz: sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga. 5 000 $ dan yuqori buyurtmalarda bepul (kichikroq buyurtmalar 45 $ dan); 100 000 $ dan qimmat buyumlar xavfsiz kuryer orqali yetkaziladi. \"Mavjud\" buyumlar bir necha ish kunida jo'natiladi; \"14 kunda jo'natiladi\" belgisi bor buyumlar buyurtma asosida topiladi va 14 kun ichida jo'natiladi. Import bojlari bo'lsa, xaridor to'laydi; to'lovdan oldin aytamiz. Qaytarish yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qabul qilinadi; pul to'lov qilingan hisobga qaytariladi.",
+        "Har bir yetkazib berishni o'zimiz tashkil qilamiz: sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga. 5 000 $ dan yuqori buyurtmalarda bepul (kichikroq buyurtmalar 45 $ dan); 100 000 $ dan qimmat buyumlar xavfsiz kuryer orqali yetkaziladi. \"Mavjud\" buyumlar bir necha ish kunida jo'natiladi; \"14 kunda jo'natiladi\" belgisi bor buyumlar buyurtma asosida topiladi va 14 kun ichida jo'natiladi. Import bojlari bo'lsa, xaridor to'laydi; to'lovdan oldin aytamiz. Qaytarish yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qabul qilinadi, sug'urtalangan qaytarib yuborish bepul; pul to'lov qilingan hisobga qaytariladi.",
       specifications: "Xususiyatlar",
       groups: { overview: "Umumiy", case: "Korpus va bezel", dial: "Siferblat", bracelet: "Bilaguzuk", movement: "Mexanizm", stones: "Toshlar va metall", details: "Tafsilotlar" } as Record<string, string>,
       gallery: { open: "{n}-rasmni to'liq ekranda ochish", close: "Yopish", prev: "Oldingi rasm", next: "Keyingi rasm", show: "{n}-rasmni ko'rsatish" },
@@ -332,19 +332,19 @@ const uz: Dictionary = {
         { q: "\"14 kunda jo'natiladi\" nimani anglatadi?", a: "Soat buyurtma asosida topiladi. Tasdiqlaganingizdan so'ng biz uni olamiz, tekshiramiz va 14 kun ichida jo'natamiz. \"Mavjud\" soatlar bir necha ish kunida jo'natiladi." },
         { q: "Soatlar quti va hujjatlar bilan keladimi?", a: "Agar soatning asl qutisi va hujjatlari bo'lsa, bu xususiyatlarda ko'rsatilgan. Siz uchun muhim ma'lumot ko'rsatilmagan bo'lsa, xariddan oldin so'rang — yozma tasdiqlaymiz." },
         { q: "Soat qanday yetkaziladi?", a: "O'zimiz tashkil qilamiz: sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga — 5 000 $ dan qimmat har bir soat uchun bepul. 100 000 $ dan qimmat buyumlar xavfsiz kuryer orqali yetkaziladi. Import QQS va bojlar bo'lsa, xaridor to'laydi; to'lovdan oldin aytamiz." },
-        { q: "Soatni qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda. Pul to'lov qilingan hisobga qaytariladi." },
+        { q: "Soatni qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda. Qaytarib yuborish bepul. Pul to'lov qilingan hisobga qaytariladi." },
       ],
       jewelry: [
         { q: "Olmoslar tabiiy va sertifikatlanganmi?", a: "Har bir e'londa toshlar, ularning vazni va sertifikat (masalan, GIA) raqami bilan ko'rsatilgan. Har bir buyum jo'natishdan oldin mutaxassislarimiz tomonidan tekshiriladi." },
         { q: "Uzuk o'lchami mos kelmasa-chi?", a: "Ma'lum bo'lsa, o'lcham har bir uzukda ko'rsatilgan. Buyurtmadan oldin so'rang — bu buyum uchun nima mumkinligini aytamiz." },
         { q: "Zargarlik buyumlari qanday yetkaziladi?", a: "Sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga; 5 000 $ dan yuqori buyurtmalarda bepul (kichikroq buyurtmalar 45 $ dan). Import QQS va bojlar qo'llanishi mumkin; to'lovdan oldin aytamiz." },
-        { q: "Buyumni qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda. Pul to'lov qilingan hisobga qaytariladi." },
+        { q: "Buyumni qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda. Qaytarib yuborish bepul. Pul to'lov qilingan hisobga qaytariladi." },
       ],
       hermes: [
         { q: "Har bir Hermès buyumi originalmi?", a: "Ha. Har bir buyum jo'natishdan oldin autentifikatsiya mutaxassislarimiz tomonidan tekshiriladi. Mustaqil tekshiruvdan o'tmasa, to'liq pul qaytariladi." },
         { q: "Sumka yangimi yoki ishlatilganmi?", a: "Holati har bir e'londa ko'rsatilgan. Biror buyumning qo'shimcha suratlari yoki videosini xohlasangiz, bizga yozing." },
         { q: "Qanday to'layman?", a: "Buyumda „Hozir sotib olish“ni bosing – sizga xavfsiz to'lov havolasini yuboramiz; karta va bank o'tkazmasi ham mavjud." },
-        { q: "Sumkani qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, ishlatilmagan va barcha jihozlari bilan. Pul to'lov qilingan hisobga qaytariladi." },
+        { q: "Sumkani qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, ishlatilmagan va barcha jihozlari bilan. Qaytarib yuborish bepul. Pul to'lov qilingan hisobga qaytariladi." },
       ],
     },
   },
@@ -385,7 +385,7 @@ const uz: Dictionary = {
       },
       {
         title: "4. 14 kun ichida qaytarish",
-        body: "Buyumni qaytarish uchun yetkazilgandan keyin 14 kun ichida biz bilan bog'laning. U taqilmagan va to'liq – yorliqlar, aksessuarlar va qadoq bilan qaytishi kerak. Sug'urtalangan qaytarishni biz tashkil qilamiz; xavfsizlik uchun pul tekshiruvdan so'ng to'lov qilingan hisobning o'ziga – bank hisobi, kripto hamyon yoki raqamli hamyonga – 7 kun ichida qaytariladi.",
+        body: "Buyumni qaytarish uchun yetkazilgandan keyin 14 kun ichida biz bilan bog'laning. U taqilmagan va to'liq – yorliqlar, aksessuarlar va qadoq bilan qaytishi kerak. Qaytarib yuborish bepul: sizga oldindan to'langan, sug'urtalangan yorliq yuboramiz; xavfsizlik uchun pul tekshiruvdan so'ng to'lov qilingan hisobning o'ziga – bank hisobi, kripto hamyon yoki raqamli hamyonga – 7 kun ichida qaytariladi.",
       },
       {
         title: "Bojxona va soliqlar",
