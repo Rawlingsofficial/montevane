@@ -5,7 +5,7 @@ const en = {
   meta: {
     homeTitle: "Hermès & Rare Watches Specialist, Monaco & Miami | Montévane",
     homeDescription:
-      "Authentic Hermès Birkin, Kelly, bag charms and Twillies, plus rare watches and jewelry. Boutique in Miami, specialists in Monaco. Authenticity guarantee, 14-day returns.",
+      "Authentic Hermès Birkin, Kelly, bag charms and Twillies, plus rare watches and jewelry. Based in Miami, delivered worldwide. Authenticity guarantee, free 14-day returns.",
     productsTitle: "Shop Authentic Hermès, Rare Watches & Jewelry",
     productsDescription:
       "Every piece in stock: Hermès Birkin and Kelly bags, exotic and HSS special orders, bag charms, Twillies and scarves, plus rare watches and jewelry. Shipped worldwide.",
@@ -18,7 +18,7 @@ const en = {
     contactTitle: "Contact Us — Miami Boutique & Monaco, WhatsApp, Telegram or Call",
     contactDescription: "Visit our Miami boutique (4000 NE 1st Avenue), or reach Montévane on WhatsApp, Telegram, Signal, phone or email about a Hermès piece or a rare watch.",
     aboutTitle: "About Montévane — Hermès & Rare Watches Specialist, Monaco & Miami",
-    aboutDescription: "Montévane has a boutique in Miami (Design District) and specialists in Monaco, specialising in authentic Hermès and rare watches, with a guarantee on every piece.",
+    aboutDescription: "Montévane is based in Miami (Design District) and specialises in authentic Hermès and rare watches, delivered worldwide with a guarantee on every piece.",
     paymentTitle: "Payment, Shipping & 14-Day Returns",
     paymentDescription:
       "Pay by bank wire, crypto (Bitcoin, USDT) or card. Fully insured, tracked worldwide shipping, and a 14-day return window on every piece.",

@@ -4,7 +4,7 @@ import type { Dictionary } from "./en";
 const de: Dictionary = {
   meta: {
     homeTitle: "Hermès & seltene Uhren – Spezialist in Monaco & Miami | Montévane",
-    homeDescription: "Original Hermès Birkin, Kelly, Bag Charms und Twillys sowie seltene Uhren und Schmuck. Boutique in Miami, Spezialisten in Monaco. Echtheitsgarantie, 14 Tage Rückgabe.",
+    homeDescription: "Original Hermès Birkin, Kelly, Bag Charms und Twillys sowie seltene Uhren und Schmuck. Mit Sitz in Miami, Versand weltweit. Echtheitsgarantie, kostenlose Rückgabe in 14 Tagen.",
     productsTitle: "Original Hermès, seltene Uhren & Schmuck kaufen",
     productsDescription: "Alle Stücke auf Lager: Hermès Birkin und Kelly, Exoten und HSS-Sonderanfertigungen, Bag Charms, Twillys und Tücher sowie seltene Uhren und Schmuck.",
     brandsTitle: "Marken – Hermès-Spezialist, seltene Uhren & Schmuck",
@@ -16,7 +16,7 @@ const de: Dictionary = {
     contactTitle: "Kontakt – Boutique in Miami & Monaco, WhatsApp, Telegram oder Anruf",
     contactDescription: "Besuchen Sie unsere Boutique in Miami (4000 NE 1st Avenue) oder schreiben Sie Montévane per WhatsApp, Telegram, Signal, Telefon oder E-Mail.",
     aboutTitle: "Über Montévane – Hermès- & Uhrenspezialist in Monaco & Miami",
-    aboutDescription: "Montévane hat eine Boutique in Miami (Design District) und Spezialisten in Monaco – spezialisiert auf originales Hermès und seltene Uhren – mit Garantie auf jedes Stück.",
+    aboutDescription: "Montévane sitzt in Miami (Design District) und ist auf originales Hermès und seltene Uhren spezialisiert – mit weltweitem Versand und Garantie auf jedes Stück.",
     paymentTitle: "Zahlung, Versand & 14 Tage Rückgabe",
     paymentDescription: "Zahlung per Überweisung, Krypto (Bitcoin, USDT) oder Karte. Voll versicherter, verfolgbarer Versand weltweit und 14 Tage Rückgaberecht auf jedes Stück.",
     privacyTitle: "Datenschutzerklärung",

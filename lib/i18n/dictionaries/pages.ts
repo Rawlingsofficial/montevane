@@ -15,7 +15,7 @@ export const PAGES: Record<Locale, PageCopy> = {
     about: {
       eyebrow: "Our Story",
       title: "Hermès & Rare Watches Specialist, Miami & Monaco",
-      description: "Hermès and rare watches — a boutique in Miami, specialists in Monaco.",
+      description: "Hermès and rare watches — based in Miami, delivered worldwide.",
       blocks: [
         {
           eyebrow: "The House",
@@ -62,7 +62,7 @@ export const PAGES: Record<Locale, PageCopy> = {
     about: {
       eyebrow: "Unsere Geschichte",
       title: "Spezialist für Hermès & seltene Uhren – Miami & Monaco",
-      description: "Hermès und seltene Uhren – Boutique in Miami, Spezialisten in Monaco.",
+      description: "Hermès und seltene Uhren – mit Sitz in Miami, Versand weltweit.",
       blocks: [
         {
           eyebrow: "Das Haus",
@@ -109,7 +109,7 @@ export const PAGES: Record<Locale, PageCopy> = {
     about: {
       eyebrow: "Bizning tariximiz",
       title: "Hermès va noyob soatlar mutaxassisi – Mayami va Monako",
-      description: "Hermès va noyob soatlar – Mayamida butik, Monakoda mutaxassislar.",
+      description: "Hermès va noyob soatlar – Mayamida joylashganmiz, butun dunyoga yetkazib beramiz.",
       blocks: [
         {
           eyebrow: "Butik",

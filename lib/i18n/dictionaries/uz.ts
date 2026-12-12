@@ -5,7 +5,7 @@ import type { Dictionary } from "./en";
 const uz: Dictionary = {
   meta: {
     homeTitle: "Hermès va noyob soatlar mutaxassisi, Monako va Mayami | Montévane",
-    homeDescription: "Original Hermès Birkin, Kelly, sumka breloklari va Twilly, shuningdek noyob soatlar va zargarlik. Mayamida butik, Monakoda mutaxassislar. Haqiqiylik kafolati, 14 kun qaytarish.",
+    homeDescription: "Original Hermès Birkin, Kelly, sumka breloklari va Twilly, shuningdek noyob soatlar va zargarlik. Mayamida joylashganmiz, butun dunyoga yetkazib beramiz. Haqiqiylik kafolati, 14 kun ichida bepul qaytarish.",
     productsTitle: "Original Hermès, noyob soatlar va zargarlik buyumlari",
     productsDescription: "Mavjud barcha mahsulotlar: Hermès Birkin va Kelly, ekzotik va HSS maxsus buyurtmalar, breloklar, Twilly va sharflar, noyob soatlar va zargarlik.",
     brandsTitle: "Brendlar – Hermès mutaxassisi, noyob soatlar va zargarlik",
@@ -17,7 +17,7 @@ const uz: Dictionary = {
     contactTitle: "Aloqa – Mayamidagi butik va Monako, WhatsApp, Telegram yoki qo'ng'iroq",
     contactDescription: "Mayamidagi butikimizga (4000 NE 1st Avenue) keling yoki Montévane bilan WhatsApp, Telegram, Signal, telefon yoki email orqali bog'laning.",
     aboutTitle: "Montévane haqida – Monako va Mayamidagi Hermès va soatlar mutaxassisi",
-    aboutDescription: "Montévane – Mayamidagi (Design District) butik va Monakodagi mutaxassislar: original Hermès va noyob soatlarga ixtisoslashgan. Har bir buyumga kafolat.",
+    aboutDescription: "Montévane Mayamida (Design District) joylashgan va original Hermès hamda noyob soatlarga ixtisoslashgan. Butun dunyoga yetkazib berish, har bir buyumga kafolat.",
     paymentTitle: "To'lov, yetkazib berish va 14 kun ichida qaytarish",
     paymentDescription: "Bank o'tkazmasi, kripto (Bitcoin, USDT) yoki karta bilan to'lov. Butun dunyoga sug'urtalangan yetkazib berish va har bir buyumni 14 kun ichida qaytarish.",
     privacyTitle: "Maxfiylik siyosati",
