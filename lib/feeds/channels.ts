@@ -38,6 +38,12 @@ export const GOOGLE_SHOPPING_SKUS = [
   "MV-H324", "MV-H352", "MV-H346", // Twilly pairs
   "MV-H365", "MV-H371", "MV-H375", // silk scarves 45 / 90
   "MV-H299", // Pegase Rodeo charm PM
+  // 2026-12-12 batch: more new Hermès silk + first new watches (no Rolex)
+  "MV-H336", "MV-H342", "MV-H343", // Twillys
+  "MV-H368", "MV-H378", // silk scarves 90
+  "MV-W1681", "MV-W1682", // Cartier Santos
+  "MV-W1793", // Tudor Black Bay
+  "MV-W1775", "MV-W1777", // Breitling Navitimer 8, Chronomat
 ];
 
 export const CHANNELS: Channel[] = [
