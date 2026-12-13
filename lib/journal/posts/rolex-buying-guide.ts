@@ -82,7 +82,7 @@ export const post: Post = {
       heading: "What a Rolex costs",
       blocks: [
         "Market prices move with demand. Steel sports models (Daytona, Submariner, GMT-Master II) trade above retail; dress models in gold are often closer to it. At the time of writing (November 2026), Rolex watches on [our Rolex page](/shop/watches/rolex) ranged from $5,700 to $825,300, with most steel sports references between roughly $10,000 and $40,000 depending on reference, year, condition and completeness.",
-        "Pieces marked \"Ships in 14 days\" are sourced to order: we secure and check the watch after you confirm, then ship it within 14 days with the same guarantee.",
+        "Pieces marked \"To order\" are sourced for you: we secure and check the watch after you confirm, then ship it within 14 days with the same guarantee.",
       ],
     },
     {
@@ -106,7 +106,7 @@ export const post: Post = {
     { q: "What does LN or BLRO mean in a Rolex reference?", a: "They describe the bezel colour. LN is black (lunette noire), LV green, BLRO blue and red (the \"Pepsi\"), BLNR blue and black, and VTNR green and black (the left-handed \"Sprite\")." },
     { q: "Is a pre-owned Rolex a good buy?", a: "Often, yes. A well-kept pre-owned Rolex with papers holds its value, avoids waiting lists, and gives access to discontinued references." },
     { q: "Does a Rolex without papers have less value?", a: "Usually it sells for somewhat less than a full set. Papers confirm the original sale; the watch itself still has to be checked either way." },
-    { q: "How long does shipping take?", a: "Watches marked In Stock ship within a few working days, insured and tracked. Watches marked Ships in 14 days are sourced to order and shipped within 14 days." },
+    { q: "How long does shipping take?", a: "Watches marked In stock ship within a few working days, insured and tracked. Watches marked To order are sourced for you and shipped within 14 days." },
   ],
   sources: [
     { label: "Rolex – official site", url: "https://www.rolex.com/" },

@@ -195,7 +195,7 @@ const de: Dictionary = {
     watchBrandTitle: "{brand} Uhren",
     watchBrandMetaTitle: "Authentische {brand} Uhren kaufen",
     watchBrandDescription: "Authentische {brand} Uhren, neu und gebraucht, jede vor dem Versand von unseren Spezialisten geprüft. Weltweiter Versand, 14 Tage Rückgabe.",
-    watchBrandIntro: "Jede {brand} Uhr wird vor dem Versand von unseren Authentifizierungsspezialisten geprüft: Gehäuse, Werk, Seriennummern und Papiere. Stücke mit dem Hinweis „Verfügbar“ gehen innerhalb weniger Tage raus; alle anderen beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen, mit derselben Garantie und voller Rückerstattung, falls ein Stück eine unabhängige Prüfung nicht besteht.",
+    watchBrandIntro: "Jede {brand} Uhr wird vor dem Versand von unseren Authentifizierungsspezialisten geprüft: Gehäuse, Werk, Seriennummern und Papiere. Stücke mit dem Hinweis „Auf Lager“ gehen innerhalb weniger Tage raus; alle anderen beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen, mit derselben Garantie und voller Rückerstattung, falls ein Stück eine unabhängige Prüfung nicht besteht.",
     jewelryTypeMetaTitle: "{type} | Diamant- & Edelschmuck",
     jewelryTypeDescription: "Edelschmuck – {type}: natürliche Diamanten und Edelsteine, zertifiziert wo angegeben und vor dem Versand geprüft. Weltweiter Versand, 14 Tage Rückgabe.",
     jewelryTypeIntro: "Natürliche Diamanten und Edelsteine in Platin und Gold. Zertifikate sind bei jedem Stück angegeben, sofern der Stein eines hat, und jedes Stück wird vor dem Versand von unseren Spezialisten geprüft.",
@@ -302,12 +302,12 @@ const de: Dictionary = {
       shippingFree: "Kostenloser versicherter Expressversand",
       shippingFrom: "Versicherter Expressversand ab {rate}",
       secureCourier: "Kostenlose Lieferung per Sicherheitskurier",
-      shipsBy: "Versand bis {date}",
+      shipsBy: "Auf Bestellung · Versand bis {date}",
       sendEnquiry: "Jetzt kaufen",
       enquireOr: "Oder kontaktieren Sie uns per",
       shippingReturns: "Versand & Rückgabe",
       shippingReturnsBody:
-        "Wir organisieren jede Lieferung selbst: versicherter Expressversand mit Sendungsverfolgung, Zustellung gegen Unterschrift, weltweit. Kostenlos ab 5.000 $ (kleinere Bestellungen ab 45 $); Stücke über 100.000 $ reisen per Sicherheitskurier, persönlich abgestimmt. Stücke mit „Verfügbar“ gehen innerhalb weniger Werktage raus; Stücke mit „Lieferung in 14 Tagen“ beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen. Etwaige Einfuhrabgaben trägt der Käufer; wir nennen sie vor der Zahlung. Rückgaben innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig, mit kostenlosem versichertem Rückversand; die Erstattung geht auf das Konto, von dem bezahlt wurde.",
+        "Wir organisieren jede Lieferung selbst: versicherter Expressversand mit Sendungsverfolgung, Zustellung gegen Unterschrift, weltweit. Kostenlos ab 5.000 $ (kleinere Bestellungen ab 45 $); Stücke über 100.000 $ reisen per Sicherheitskurier, persönlich abgestimmt. Stücke mit „Auf Lager“ gehen innerhalb weniger Werktage raus; Stücke mit „Auf Bestellung“ beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen. Etwaige Einfuhrabgaben trägt der Käufer; wir nennen sie vor der Zahlung. Rückgaben innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig, mit kostenlosem versichertem Rückversand; die Erstattung geht auf das Konto, von dem bezahlt wurde.",
       specifications: "Technische Daten",
       groups: { overview: "Überblick", case: "Gehäuse & Lünette", dial: "Zifferblatt", bracelet: "Armband", movement: "Uhrwerk", stones: "Steine & Metall", details: "Details" } as Record<string, string>,
       gallery: { open: "Bild {n} im Vollbild öffnen", close: "Schließen", prev: "Vorheriges Bild", next: "Nächstes Bild", show: "Bild {n} anzeigen" },
@@ -328,7 +328,7 @@ const de: Dictionary = {
     faq: {
       watches: [
         { q: "Ist jede Uhr echt?", a: "Ja. Jede Uhr wird vor dem Versand von unseren Authentifizierungsspezialisten geprüft: Gehäuse, Werk, Serien- und Referenznummern sowie angegebene Box und Papiere. Besteht ein Stück eine unabhängige Prüfung nicht, erstatten wir den vollen Preis." },
-        { q: "Was bedeutet „Lieferung in 14 Tagen“?", a: "Die Uhr wird auf Bestellung beschafft. Nach Ihrer Bestätigung sichern und prüfen wir sie und versenden sie innerhalb von 14 Tagen. Uhren mit „Verfügbar“ gehen innerhalb weniger Werktage raus." },
+        { q: "Was bedeutet „Auf Bestellung“?", a: "Die Uhr wird auf Bestellung beschafft. Nach Ihrer Bestätigung sichern und prüfen wir sie und versenden sie innerhalb von 14 Tagen. Uhren mit „Auf Lager“ gehen innerhalb weniger Werktage raus." },
         { q: "Haben die Uhren Box und Papiere?", a: "Wenn eine Uhr Originalbox und -papiere hat, steht das in den technischen Daten. Fehlt eine Angabe, die Ihnen wichtig ist, fragen Sie vor dem Kauf – wir bestätigen es schriftlich." },
         { q: "Wie wird die Uhr versendet?", a: "Wir organisieren den Versand selbst: versicherter Expressversand mit Sendungsverfolgung und Zustellung gegen Unterschrift, weltweit – kostenlos für jede Uhr über 5.000 $. Stücke über 100.000 $ reisen per Sicherheitskurier. Etwaige Einfuhrumsatzsteuer und Zölle trägt der Käufer; wir nennen sie vor der Zahlung." },
         { q: "Kann ich eine Uhr zurückgeben?", a: "Ja, innerhalb von 14 Tagen nach Lieferung, ungetragen und vollständig. Der Rückversand ist kostenlos. Die Erstattung geht auf das Konto, von dem bezahlt wurde." },
@@ -347,7 +347,7 @@ const de: Dictionary = {
       ],
     },
   },
-  availability: { in_stock: "Verfügbar", pre_order: "Lieferung in 14 Tagen", sold_out: "Verkauft", coming_soon: "Demnächst" },
+  availability: { in_stock: "Auf Lager", pre_order: "Auf Bestellung", sold_out: "Verkauft", coming_soon: "Demnächst" },
   contact: {
     eyebrow: "Concierge",
     title: "Kontakt",

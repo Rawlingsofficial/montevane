@@ -303,12 +303,12 @@ const uz: Dictionary = {
       shippingFree: "Bepul sug'urtalangan ekspress yetkazish",
       shippingFrom: "Sug'urtalangan ekspress yetkazish {rate} dan",
       secureCourier: "Bepul xavfsiz kuryer orqali yetkazish",
-      shipsBy: "{date} gacha jo'natiladi",
+      shipsBy: "Buyurtmaga · {date} gacha jo'natiladi",
       sendEnquiry: "Hozir sotib olish",
       enquireOr: "Yoki biz bilan bog'laning",
       shippingReturns: "Yetkazish va qaytarish",
       shippingReturnsBody:
-        "Har bir yetkazib berishni o'zimiz tashkil qilamiz: sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga. 5 000 $ dan yuqori buyurtmalarda bepul (kichikroq buyurtmalar 45 $ dan); 100 000 $ dan qimmat buyumlar xavfsiz kuryer orqali yetkaziladi. \"Mavjud\" buyumlar bir necha ish kunida jo'natiladi; \"14 kunda jo'natiladi\" belgisi bor buyumlar buyurtma asosida topiladi va 14 kun ichida jo'natiladi. Import bojlari bo'lsa, xaridor to'laydi; to'lovdan oldin aytamiz. Qaytarish yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qabul qilinadi, sug'urtalangan qaytarib yuborish bepul; pul to'lov qilingan hisobga qaytariladi.",
+        "Har bir yetkazib berishni o'zimiz tashkil qilamiz: sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga. 5 000 $ dan yuqori buyurtmalarda bepul (kichikroq buyurtmalar 45 $ dan); 100 000 $ dan qimmat buyumlar xavfsiz kuryer orqali yetkaziladi. \"Mavjud\" buyumlar bir necha ish kunida jo'natiladi; \"Buyurtmaga\" belgisi bor buyumlar buyurtma asosida topiladi va 14 kun ichida jo'natiladi. Import bojlari bo'lsa, xaridor to'laydi; to'lovdan oldin aytamiz. Qaytarish yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qabul qilinadi, sug'urtalangan qaytarib yuborish bepul; pul to'lov qilingan hisobga qaytariladi.",
       specifications: "Xususiyatlar",
       groups: { overview: "Umumiy", case: "Korpus va bezel", dial: "Siferblat", bracelet: "Bilaguzuk", movement: "Mexanizm", stones: "Toshlar va metall", details: "Tafsilotlar" } as Record<string, string>,
       gallery: { open: "{n}-rasmni to'liq ekranda ochish", close: "Yopish", prev: "Oldingi rasm", next: "Keyingi rasm", show: "{n}-rasmni ko'rsatish" },
@@ -329,7 +329,7 @@ const uz: Dictionary = {
     faq: {
       watches: [
         { q: "Har bir soat originalmi?", a: "Ha. Har bir soat jo'natishdan oldin autentifikatsiya mutaxassislarimiz tomonidan tekshiriladi: korpus, mexanizm, seriya va referens raqamlari hamda ko'rsatilgan quti va hujjatlar. Agar buyum mustaqil tekshiruvdan o'tmasa, to'liq pul qaytariladi." },
-        { q: "\"14 kunda jo'natiladi\" nimani anglatadi?", a: "Soat buyurtma asosida topiladi. Tasdiqlaganingizdan so'ng biz uni olamiz, tekshiramiz va 14 kun ichida jo'natamiz. \"Mavjud\" soatlar bir necha ish kunida jo'natiladi." },
+        { q: "\"Buyurtmaga\" nimani anglatadi?", a: "Soat buyurtma asosida topiladi. Tasdiqlaganingizdan so'ng biz uni olamiz, tekshiramiz va 14 kun ichida jo'natamiz. \"Mavjud\" soatlar bir necha ish kunida jo'natiladi." },
         { q: "Soatlar quti va hujjatlar bilan keladimi?", a: "Agar soatning asl qutisi va hujjatlari bo'lsa, bu xususiyatlarda ko'rsatilgan. Siz uchun muhim ma'lumot ko'rsatilmagan bo'lsa, xariddan oldin so'rang — yozma tasdiqlaymiz." },
         { q: "Soat qanday yetkaziladi?", a: "O'zimiz tashkil qilamiz: sug'urtalangan ekspress, kuzatiladigan, imzo bilan, butun dunyoga — 5 000 $ dan qimmat har bir soat uchun bepul. 100 000 $ dan qimmat buyumlar xavfsiz kuryer orqali yetkaziladi. Import QQS va bojlar bo'lsa, xaridor to'laydi; to'lovdan oldin aytamiz." },
         { q: "Soatni qaytarsa bo'ladimi?", a: "Ha, yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda. Qaytarib yuborish bepul. Pul to'lov qilingan hisobga qaytariladi." },
@@ -348,7 +348,7 @@ const uz: Dictionary = {
       ],
     },
   },
-  availability: { in_stock: "Mavjud", pre_order: "14 kunda jo'natiladi", sold_out: "Sotilgan", coming_soon: "Tez orada" },
+  availability: { in_stock: "Mavjud", pre_order: "Buyurtmaga", sold_out: "Sotilgan", coming_soon: "Tez orada" },
   contact: {
     eyebrow: "Konsyerj",
     title: "Biz bilan bog'laning",
