@@ -1,4 +1,5 @@
 import type { FeedItem } from "./items";
+import socialSkus from "./social-skus.json";
 
 /**
  * Pinterest and Meta are strict about counterfeit signals and stock accuracy,
@@ -24,9 +25,14 @@ function cleanDescription(text: string): string {
   return kept;
 }
 
+// Pieces the social catalogs carried before the site moved most stock to
+// "To order" (2026-12-13). The site label is for the website only; Pinterest
+// and Meta keep this selection, plus anything marked In stock on the site.
+const SOCIAL_SKUS = new Set<string>(socialSkus);
+
 export function pinterestItems(items: FeedItem[]): FeedItem[] {
   return items
-    .filter((i) => !i.toOrder && i.availability === "in_stock")
+    .filter((i) => i.availability === "in_stock" && (!i.toOrder || SOCIAL_SKUS.has(i.id)))
     .filter((i) => !ALTERED.test(`${i.title} ${i.description}`))
     .map((i) => {
       const description = cleanDescription(i.description);
