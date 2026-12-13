@@ -192,6 +192,7 @@ const de: Dictionary = {
     },
   },
   listing: {
+    availabilityNote: "Auf Lager: Versand innerhalb weniger Werktage. Auf Bestellung: Wir besorgen das Stück für Sie, Versand innerhalb von 14 Tagen.",
     watchBrandTitle: "{brand} Uhren",
     watchBrandMetaTitle: "Authentische {brand} Uhren kaufen",
     watchBrandDescription: "Authentische {brand} Uhren, neu und gebraucht, jede vor dem Versand von unseren Spezialisten geprüft. Weltweiter Versand, 14 Tage Rückgabe.",

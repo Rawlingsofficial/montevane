@@ -11,6 +11,7 @@ import { Pagination, pagePath } from "@/components/common/Pagination";
 import { SourcingCta } from "@/components/common/SourcingCta";
 import { ProductGrid } from "@/components/products/ProductGrid";
 import { Expandable } from "@/components/shop/Expandable";
+import { AvailabilityTabs } from "@/components/shop/AvailabilityTabs";
 import { ListingFaq } from "@/components/shop/ListingFaq";
 import { ListingFilters, type FilterLabels } from "@/components/shop/ListingFilters";
 import { EMPTY_QUERY, hasQuery, queryString, type ListingQuery } from "@/lib/catalog/filters";
@@ -209,6 +210,12 @@ export async function CategoryListing({
               ...(filter.condition ? (["condition"] as const) : []),
             ]}
             labels={filterLabels(locale)}
+          />
+          <AvailabilityTabs
+            basePath={localePath(locale, base)}
+            query={query}
+            options={options.availability}
+            labels={{ all: t.listing.all, in_stock: t.availability.in_stock, pre_order: t.availability.pre_order, note: t.listing.availabilityNote }}
           />
           <h2 className="mb-6 text-xs tracking-[0.1em] text-muted-foreground uppercase">
             {listing.total === 1 ? t.listing.piece : fmt(t.listing.pieces, { n: listing.total })}

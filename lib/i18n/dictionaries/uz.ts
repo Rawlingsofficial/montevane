@@ -193,6 +193,7 @@ const uz: Dictionary = {
     },
   },
   listing: {
+    availabilityNote: "Mavjud – bir necha ish kunida jo'natiladi. Buyurtmaga – siz uchun topamiz, 14 kun ichida jo'natiladi.",
     watchBrandTitle: "{brand} soatlari",
     watchBrandMetaTitle: "Original {brand} soatlari sotuvda",
     watchBrandDescription: "Original {brand} soatlari, yangi va ishlatilgan, har biri jo'natishdan oldin mutaxassislarimiz tomonidan tekshiriladi. Butun dunyoga yetkazish, 14 kunlik qaytarish.",

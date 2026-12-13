@@ -200,6 +200,7 @@ const en = {
     "custom-rare": { name: "Custom & Rare", description: "Customised and hard-to-find Hermès pieces." },
   } as Record<string, { name: string; description: string }>,
   listing: {
+    availabilityNote: "In stock ships within a few business days. To order is sourced for you and ships within 14 days.",
     watchBrandTitle: "{brand} Watches",
     watchBrandMetaTitle: "Authentic {brand} Watches for Sale",
     watchBrandDescription: "Authentic {brand} watches, new and pre-owned, each verified by our authentication specialists before it ships. Worldwide delivery, 14-day returns.",
