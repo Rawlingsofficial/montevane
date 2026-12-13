@@ -275,13 +275,15 @@ export async function getProductsBySku(skus: string[], locale: Locale = DEFAULT_
 }
 
 /** Slugs and last-modified dates of every live product (sitemap, static params). */
-export async function getProductIndex(): Promise<{ slug: string; updatedAt: Date; images: string[] }[]> {
+export async function getProductIndex(): Promise<{ slug: string; sku: string; inStock: boolean; updatedAt: Date; images: string[] }[]> {
   const rows = await db
-    .select({ slug: p.slug, updatedAt: p.updatedAt, main: p.mainImageUrl, related: p.relatedImages })
+    .select({ slug: p.slug, sku: p.sku, availability: p.availabilityStatus, updatedAt: p.updatedAt, main: p.mainImageUrl, related: p.relatedImages })
     .from(p)
     .where(isLive);
   return rows.map((r) => ({
     slug: r.slug,
+    sku: r.sku,
+    inStock: r.availability === "in_stock",
     updatedAt: r.updatedAt,
     images: [r.main, ...[...r.related].sort((a, b) => a.position - b.position).map((i) => i.url)].filter(Boolean),
   }));
