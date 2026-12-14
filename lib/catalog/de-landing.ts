@@ -44,7 +44,8 @@ So funktioniert der Kauf bei uns: Taschen mit „Auf Lager“ gehen innerhalb we
       { label: "Birkins aus Exotenleder", href: "/shop/birkin-bags/exotic-leather" },
       { label: "Hermès Kelly Taschen", href: "/shop/kelly-bags" },
       { label: "Versand nach Deutschland, Österreich & Schweiz", href: "/versand" },
-      { label: "Datumsstempel lesen (Englisch)", href: "/journal/hermes-date-stamp-chart", en: true },
+      { label: "Ratgeber: Birkin kaufen – worauf achten?", href: "/ratgeber/birkin-kaufen" },
+      { label: "Ratgeber: Datumsstempel lesen", href: "/ratgeber/birkin-datumsstempel" },
       { label: "Birkin oder Kelly? (Englisch)", href: "/journal/birkin-vs-kelly", en: true },
     ],
     faq: [
@@ -102,9 +103,9 @@ So funktioniert der Kauf bei uns: Taschen mit „Auf Lager“ gehen innerhalb we
       { label: "Limitierte Editionen", href: "/shop/kelly-bags/limited-edition" },
       { label: "Hermès Birkin Taschen", href: "/shop/birkin-bags" },
       { label: "Versand nach Deutschland, Österreich & Schweiz", href: "/versand" },
-      { label: "Kelly 25 oder 28? (Englisch)", href: "/journal/kelly-25-vs-28", en: true },
+      { label: "Ratgeber: Kelly-Größen im Vergleich", href: "/ratgeber/hermes-kelly-groessen" },
       { label: "Birkin oder Kelly? (Englisch)", href: "/journal/birkin-vs-kelly", en: true },
-      { label: "Datumsstempel lesen (Englisch)", href: "/journal/hermes-date-stamp-chart", en: true },
+      { label: "Ratgeber: Datumsstempel lesen", href: "/ratgeber/birkin-datumsstempel" },
     ],
     faq: [
       {

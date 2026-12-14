@@ -3,6 +3,7 @@ import { countProducts, getBrandConditions, getBrands, getCategories, getCollect
 import { publishedPosts, TOPICS } from "@/lib/journal";
 import { DEFAULT_LOCALE, LOCALES, siteUrl, type Locale } from "@/lib/i18n/config";
 import { GOOGLE_SHOPPING_SKUS } from "@/lib/feeds/channels";
+import { RATGEBER } from "@/lib/ratgeber";
 import { absoluteUrl, languageAlternates } from "@/lib/seo/metadata";
 
 /**
@@ -78,6 +79,9 @@ async function entries(): Promise<Entry[]> {
     { path: "/payment-shipping", priority: 0.6, key: true },
     // German-only shipping page (DDP for Germany, Austria, Switzerland).
     { path: "/versand", priority: 0.6, key: true, locales: ["de"] as const },
+    // German buying guides (German only).
+    { path: "/ratgeber", priority: 0.5, locales: ["de"] as const },
+    ...RATGEBER.map((r) => ({ path: `/ratgeber/${r.slug}`, priority: 0.7, key: true, lastModified: new Date(r.date), locales: ["de"] as const })),
     { path: "/contact", priority: 0.6, key: true },
     { path: "/sell", priority: 0.6 },
     { path: "/about", priority: 0.5, key: true },
