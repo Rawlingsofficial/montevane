@@ -78,18 +78,25 @@ console.log(`Unmapped terms (${unk.length}):`, unk.slice(0, 80).map(([k, v]) => 
 
 if (flag("--write")) {
   const stamp = new Date().toISOString().slice(0, 10);
-  const file = `${process.env.HOME}/Documents/montevane-backups/i18n-${stamp}.json`;
+  const file = `${process.env.HOME}/Documents/montevane-backups/i18n-${stamp}-${Date.now()}.json`;
   fs.writeFileSync(file, JSON.stringify(products.map((p) => ({ id: p.id, sku: p.sku, i18n: p.i18n }))));
   console.log("Backup:", file);
+  // --overwrite-generated: replace texts this script wrote before, keep anything that was set by hand
+  // before the first run (read from the earliest backup).
   const overwrite = flag("--overwrite");
+  const handMade = new Map();
+  const first = val("--keep-from");
+  if (first) for (const r of JSON.parse(fs.readFileSync(first, "utf8"))) handMade.set(r.id, r.i18n?.de ?? {});
   // Batched: one UPDATE per 200 products (a round trip each), not one per product.
   const rowsDe = [];
   for (const { p, g } of out) {
     if (!g) continue;
     const de = { ...(p.i18n?.de ?? {}) };
-    if (overwrite || !de.name) de.name = g.name;
-    if (overwrite || !de.description) de.description = g.description;
-    if (overwrite || !de.shortDescription) de.shortDescription = g.shortDescription;
+    const hand = handMade.get(p.id) ?? {};
+    const regen = flag("--overwrite-generated");
+    if (overwrite || !de.name || (regen && !hand.name)) de.name = g.name;
+    if (overwrite || !de.description || (regen && !hand.description)) de.description = g.description;
+    if (overwrite || !de.shortDescription || (regen && !hand.shortDescription)) de.shortDescription = g.shortDescription;
     rowsDe.push({ id: p.id, de });
   }
   await c.query("begin");

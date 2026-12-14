@@ -181,8 +181,12 @@ function sizeOf(name, model) {
 }
 
 function colourName(p) {
-  const c = clean(p.color).replace(/\s*\(.*?\)\s*/g, "").replace(/\band\b/gi, "&");
-  return c;
+  const c = clean(p.color).replace(/\s*\(.*?\)\s*/g, "");
+  return c
+    .split(/\s*(?:\band\b|&|,)\s*/i)
+    .filter(Boolean)
+    .map((x) => colourDe(x))
+    .join(" & ");
 }
 
 export function bag(p) {
