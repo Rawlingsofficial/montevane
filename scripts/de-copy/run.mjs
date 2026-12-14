@@ -92,6 +92,7 @@ if (flag("--write")) {
   for (const { p, g } of out) {
     if (!g) continue;
     const de = { ...(p.i18n?.de ?? {}) };
+    if (de.hand && !overwrite) continue; // hand-written (scripts/de-copy/hand-52.mjs): never regenerated
     const hand = handMade.get(p.id) ?? {};
     const regen = flag("--overwrite-generated");
     if (overwrite || !de.name || (regen && !hand.name)) de.name = g.name;
