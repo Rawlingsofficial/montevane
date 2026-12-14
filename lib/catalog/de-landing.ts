@@ -99,6 +99,7 @@ So funktioniert der Kauf bei uns: Taschen mit „Auf Lager“ gehen innerhalb we
     linksTitle: "Mehr zur Kelly",
     links: [
       { label: "Kelly auf Lager – sofort lieferbar", href: "/shop/kelly-bags?availability=in_stock" },
+      { label: "Hermès Kelly Mini II", href: "/shop/kelly-bags/kelly-mini" },
       { label: "Neue, ungetragene Kellys", href: "/shop/kelly-bags/new-unused" },
       { label: "Limitierte Editionen", href: "/shop/kelly-bags/limited-edition" },
       { label: "Hermès Birkin Taschen", href: "/shop/birkin-bags" },

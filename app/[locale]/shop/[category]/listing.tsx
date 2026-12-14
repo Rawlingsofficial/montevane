@@ -33,7 +33,7 @@ import {
   allWatchesCopy,
   conditionCopy,
 } from "@/lib/catalog/listing-copy";
-import { DE_LANDING } from "@/lib/catalog/de-landing";
+import { landing } from "@/lib/catalog/landing";
 import {
   getCategories,
   getContactChannels,
@@ -80,14 +80,14 @@ async function categoryCopy(
   const category = (await getCategories()).find((c) => c.slug === slug);
   if (!category) return null;
   const known = t.categories[slug];
-  // German Birkin / Kelly pages: search title, snippet and intro tuned to German searches.
-  const de = locale === "de" ? DE_LANDING[slug] : undefined;
-  if (known && de)
+  // Main pages with landing extras (lib/catalog/landing.ts): search title, snippet and intro.
+  const extra = landing(locale, slug);
+  if (known && extra)
     return {
       ...known,
-      metaTitle: de.metaTitle,
-      metaDescription: de.metaDescription,
-      intro: de.intro,
+      metaTitle: extra.metaTitle,
+      metaDescription: extra.metaDescription,
+      intro: extra.intro,
     };
   if (known) return known;
   const title = fmt(t.meta.brandTitle, { brand: category.name });
@@ -274,6 +274,7 @@ export async function CategoryListing({
   );
   const byBrand = BRAND_SUBCATEGORIES.has(category);
   const guide = guideFor(category, sub);
+  const lp = !sub ? landing(locale, category) : undefined;
 
   const crumbs = [
     { name: t.nav.home, path: "/" },
@@ -441,22 +442,21 @@ export async function CategoryListing({
         {page === 1 &&
           !filtered &&
           !sub &&
-          locale === "de" &&
-          DE_LANDING[category] && (
+          lp && (
             <section className="mt-16 grid max-w-5xl gap-12 lg:grid-cols-[3fr_2fr]">
               <div>
-                <h2 className="text-2xl">{DE_LANDING[category].sizesTitle}</h2>
+                <h2 className="text-2xl">{lp.sizesTitle}</h2>
                 <div className="mt-6 overflow-x-auto">
                   <table className="w-full min-w-[34rem] text-left text-sm">
                     <thead className="text-xs tracking-[0.1em] text-muted-foreground uppercase">
                       <tr className="border-b border-border">
-                        <th className="py-2 pr-4 font-normal">Größe</th>
-                        <th className="py-2 pr-4 font-normal">Maße</th>
-                        <th className="py-2 font-normal">Was hineinpasst</th>
+                        <th className="py-2 pr-4 font-normal">{lp.sizeHead[0]}</th>
+                        <th className="py-2 pr-4 font-normal">{lp.sizeHead[1]}</th>
+                        <th className="py-2 font-normal">{lp.sizeHead[2]}</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-border">
-                      {DE_LANDING[category].sizes.map((row) => (
+                      {lp.sizes.map((row) => (
                         <tr key={row.size}>
                           <td className="py-3 pr-4 align-top font-medium whitespace-nowrap">
                             {row.size}
@@ -473,10 +473,10 @@ export async function CategoryListing({
                   </table>
                 </div>
               </div>
-              <nav aria-label={DE_LANDING[category].linksTitle}>
-                <h2 className="text-2xl">{DE_LANDING[category].linksTitle}</h2>
+              <nav aria-label={lp.linksTitle}>
+                <h2 className="text-2xl">{lp.linksTitle}</h2>
                 <ul className="mt-6 space-y-3 text-sm">
-                  {DE_LANDING[category].links.map((l) => (
+                  {lp.links.map((l) => (
                     <li key={l.href}>
                       <Link
                         href={l.en ? l.href : localePath(locale, l.href)}
@@ -529,9 +529,7 @@ export async function CategoryListing({
           <ListingFaq
             title={t.ui.faqTitle}
             items={[
-              ...(locale === "de" && !sub
-                ? (DE_LANDING[category]?.faq ?? [])
-                : []),
+              ...(lp?.faq ?? []),
               ...t.ui.faq[faqFor(category)],
             ]}
           />

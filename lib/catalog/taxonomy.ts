@@ -59,7 +59,9 @@ export const BAG_SUBS = [
   { slug: "hss", collection: "hss-special-order" },
   { slug: "custom-special-order", collection: "custom-rare" },
   { slug: "limited-edition", collection: "limited-edition" },
-] as const satisfies readonly { slug: string; condition?: "new" | "pre_owned"; collection?: string }[];
+  // Kelly only: the Kelly Mini II and other Mini Kellys (searched for on its own, esp. in Germany).
+  { slug: "kelly-mini", nameMatches: ["mini"], only: "kelly-bags" },
+] as const satisfies readonly { slug: string; condition?: "new" | "pre_owned"; collection?: string; nameMatches?: readonly string[]; only?: string }[];
 
 /** Condition pages under every watch brand: /shop/watches/<brand>/<slug>. */
 export const CONDITION_SUBS = [

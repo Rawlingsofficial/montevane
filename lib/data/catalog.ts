@@ -382,8 +382,9 @@ export async function getSubcategories(category: string): Promise<Subcategory[]>
     return rows.sort((a, b) => rank(a.slug) - rank(b.slug) || a.name.localeCompare(b.name));
   }
   if (BAG_SUB_CATEGORIES.has(category)) {
-    const counts = await Promise.all(BAG_SUBS.map((b) => countProducts(bagFilter(b, category))));
-    return BAG_SUBS.map((b, i) => ({ slug: b.slug, name: b.slug, count: counts[i] })).filter((b) => b.count > 0);
+    const subs = BAG_SUBS.filter((b) => !("only" in b) || b.only === category);
+    const counts = await Promise.all(subs.map((b) => countProducts(bagFilter(b, category))));
+    return subs.map((b, i) => ({ slug: b.slug, name: b.slug, count: counts[i] })).filter((b) => b.count > 0);
   }
   if (category === "jewelry") {
     const rows = await db
@@ -430,13 +431,15 @@ export async function subcategoryFilter(
     return count ? { filter, name: found.name, count, parentCount: found.count, condition: cond.condition } : null;
   }
   if (BRAND_SUBCATEGORIES.has(category)) return { filter: { category, brand: sub }, name: found.name, count: found.count, parentCount: 0 };
-  const bag = BAG_SUB_CATEGORIES.has(category) ? BAG_SUBS.find((b) => b.slug === sub) : undefined;
+  const bag = BAG_SUB_CATEGORIES.has(category) ? BAG_SUBS.find((b) => b.slug === sub && (!("only" in b) || b.only === category)) : undefined;
   if (bag) return { filter: bagFilter(bag, category), name: found.name, count: found.count, parentCount: await countProducts({ category }), bag: bag.slug };
   return { filter: { category, piece: found.name }, name: found.name, count: found.count, parentCount: 0 };
 }
 
 function bagFilter(b: (typeof BAG_SUBS)[number], category: string): ProductFilter {
-  return "condition" in b ? { category, condition: b.condition } : { category, collection: b.collection };
+  if ("condition" in b) return { category, condition: b.condition };
+  if ("nameMatches" in b) return { category, nameMatches: [...b.nameMatches] };
+  return { category, collection: b.collection };
 }
 
 /**

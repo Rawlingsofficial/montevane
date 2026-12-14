@@ -228,6 +228,35 @@ export function conditionCopy(condition: "new" | "pre_owned", brand: string, loc
 }
 
 const KELLY_COPY: Record<string, Record<Locale, ListingCopy>> = {
+  "kelly-mini": {
+    en: {
+      name: "Kelly Mini",
+      title: "Hermès Kelly Mini II",
+      metaTitle: "Hermès Kelly Mini II for Sale – Sellier, Exotic & Limited | Montévane",
+      metaDescription:
+        "Authentic Hermès Kelly Mini II and Mini Kelly bags – Sellier, Chèvre, Box Calf, alligator and limited editions. New, checked by our specialists, insured shipping.",
+      intro:
+        "The Kelly Mini II is the smallest Kelly with a shoulder strap and one of the hardest Hermès bags to find. At about 19 × 12 × 6 cm it holds a phone, cards and a lipstick – and it is worn cross-body, on the shoulder or by the handle.\n\nMost Minis are made in Sellier construction, with the seams on the outside and crisp edges that keep the tiny bag perfectly structured. Hermès makes them in Chèvre, Box Calf, Epsom, exotic leathers and in limited editions such as Pampilles, Clouté or Picnic, each in very small numbers.\n\nAll our Kelly Minis are new and checked by our specialists before they ship, insured and signed for. To the EU and Switzerland the final price already includes import duties and VAT.",
+    },
+    de: {
+      name: "Kelly Mini",
+      title: "Hermès Kelly Mini II",
+      metaTitle: "Hermès Kelly Mini II kaufen – Sellier, Exoten & Limited Editions | Montévane",
+      metaDescription:
+        "Original Hermès Kelly Mini II und Mini Kelly – Sellier, Chèvre, Box Calf, Alligator und limitierte Editionen. Neu, geprüft, Endpreis inkl. Zoll & MwSt., versicherter Versand.",
+      intro:
+        "Die Kelly Mini II ist die kleinste Kelly mit Schulterriemen und eine der am schwersten erhältlichen Hermès-Taschen. Mit etwa 19 × 12 × 6 cm passen Handy, Karten und ein Lippenstift hinein – getragen wird sie quer über dem Körper, über der Schulter oder am Henkel.\n\nDie meisten Minis sind in Sellier-Ausführung gefertigt: Die Nähte liegen außen, die Kanten sind scharf, und die kleine Tasche behält ihre klare Form. Hermès fertigt sie in Chèvre, Box Calf, Epsom, Exotenleder und in limitierten Editionen wie Pampilles, Clouté oder Picnic – jeweils in sehr kleiner Stückzahl.\n\nAlle Kelly Minis bei uns sind neu und werden vor dem Versand von unseren Spezialisten geprüft, versichert und gegen Unterschrift zugestellt. Nach Deutschland, Österreich und in die Schweiz sind Zoll und Einfuhrumsatzsteuer bereits im Endpreis enthalten.",
+    },
+    uz: {
+      name: "Kelly Mini",
+      title: "Hermès Kelly Mini II",
+      metaTitle: "Hermès Kelly Mini II sotib olish – Sellier, ekzotik va limitlangan | Montévane",
+      metaDescription:
+        "Original Hermès Kelly Mini II va Mini Kelly – Sellier, Chèvre, Box Calf, alligator va limitlangan nashrlar. Yangi, mutaxassislar tekshiruvi, sug'urtalangan yetkazib berish.",
+      intro:
+        "Kelly Mini II – yelka tasmasi bor eng kichik Kelly va topish eng qiyin Hermès sumkalaridan biri. Taxminan 19 × 12 × 6 sm o'lchamda: telefon, kartalar va lab bo'yog'i sig'adi.\n\nKo'pchilik Minilar Sellier usulida tikilgan: choklar tashqarida, qirralar tiniq. Hermès ularni Chèvre, Box Calf, Epsom, ekzotik terilarda va Pampilles, Clouté, Picnic kabi limitlangan nashrlarda juda kam miqdorda ishlab chiqaradi.\n\nBarcha Kelly Minilarimiz yangi, jo'natishdan oldin mutaxassislarimiz tomonidan tekshiriladi va sug'urtalangan holda yetkaziladi.",
+    },
+  },
   "pre-owned": {
     en: {
       name: "Pre-Owned Kelly Bags",

@@ -76,6 +76,31 @@ export const WATCH_BRAND_COPY: Record<string, Record<Locale, string>> = {
     de: "Jacob & Co. wurde 1986 von Jacob Arabo in New York gegründet. Bekannt ist die Marke für Juwelenuhren und spektakuläre Komplikationen wie die Astronomia, deren Werk sich unter einer Saphirkuppel um sich selbst dreht, sowie für Epic X und die Bugatti-Kooperationen.",
     uz: "Jacob & Co. 1986-yilda Nyu-Yorkda Jeykob Arabo tomonidan asos solingan. Brend zargarlik soatlari va ajoyib murakkabliklari bilan mashhur – masalan, mexanizmi sapfir gumbaz ichida o'z atrofida aylanadigan Astronomia, shuningdek Epic X va Bugatti hamkorliklari.",
   },
+  "roger-dubuis": {
+    en: "Roger Dubuis was founded in Geneva in 1995 and is known for bold, skeletonised watches with a strong architectural look. The Excalibur – with its star-shaped bridges and large, open dial – is the house's signature. Many calibres carry the Poinçon de Genève, the Geneva Seal for the highest standard of finishing.",
+    de: "Roger Dubuis wurde 1995 in Genf gegründet und steht für markante, skelettierte Uhren mit fast architektonischem Look. Das Aushängeschild ist die Excalibur mit ihren sternförmigen Brücken und dem offenen Zifferblatt. Viele Kaliber tragen das Genfer Siegel (Poinçon de Genève) – ein Zeichen für feinste Verarbeitung.",
+    uz: "Roger Dubuis 1995-yilda Jenevada tashkil topgan va skeletlangan, me'moriy ko'rinishdagi soatlari bilan mashhur. Brendning ramzi – yulduzsimon ko'priklari va ochiq siferblatli Excalibur. Ko'plab kalibrlar Jeneva muhri (Poinçon de Genève) bilan belgilangan.",
+  },
+  blancpain: {
+    en: "Blancpain traces its roots to 1735 and calls itself the oldest watch brand in the world. Its Fifty Fathoms (1953) was one of the first modern diving watches, made for French navy combat divers. Alongside it, the Villeret line stands for classic dress watches and fine complications such as moon phases and full calendars.",
+    de: "Blancpain geht auf das Jahr 1735 zurück und gilt als älteste Uhrenmarke der Welt. Die Fifty Fathoms von 1953 war eine der ersten modernen Taucheruhren, entwickelt für die Kampfschwimmer der französischen Marine. Daneben steht die Villeret-Linie für klassische Dresswatches und feine Komplikationen wie Mondphase und Vollkalender. Blancpain-Uhren behalten ihren Wert gut – gebraucht sind sie oft deutlich günstiger als neu.",
+    uz: "Blancpain 1735-yilga borib taqaladi va dunyodagi eng qadimgi soat brendi hisoblanadi. 1953-yilgi Fifty Fathoms birinchi zamonaviy g'avvos soatlaridan biri edi. Villeret liniyasi esa klassik soatlar va oy fazasi kabi murakkab funksiyalar bilan mashhur.",
+  },
+  iwc: {
+    en: "IWC Schaffhausen was founded in 1868 by an American watchmaker on the Rhine in northern Switzerland. The house is known for its Pilot's Watches, the elegant Portugieser with its large, clean dial, and the Aquatimer divers. IWC builds robust, engineering-led watches with in-house movements and long power reserves.",
+    de: "IWC Schaffhausen wurde 1868 von einem amerikanischen Uhrmacher am Rhein in der Nordschweiz gegründet. Bekannt ist die Marke für ihre Fliegeruhren, die elegante Portugieser mit großem, klarem Zifferblatt und die Taucheruhren der Aquatimer-Linie. IWC baut robuste, technisch durchdachte Uhren mit Manufakturwerken und langer Gangreserve.",
+    uz: "IWC Schaffhausen 1868-yilda Shveytsariya shimolida, Reyn bo'yida tashkil topgan. Brend uchuvchi soatlari, katta va toza siferblatli nafis Portugieser hamda Aquatimer g'avvos soatlari bilan mashhur.",
+  },
+  "girard-perregaux": {
+    en: "Girard-Perregaux, based in La Chaux-de-Fonds since 1791, is famous for its Tourbillon with Three Gold Bridges – a design first shown in the 19th century. Today the Laureato, a sporty steel watch with an octagonal bezel and integrated bracelet, is its best-known model.",
+    de: "Girard-Perregaux sitzt seit 1791 in La Chaux-de-Fonds und ist berühmt für das Tourbillon mit drei Goldbrücken, ein Design aus dem 19. Jahrhundert. Das bekannteste Modell ist heute die Laureato: eine sportliche Stahluhr mit achteckiger Lünette und integriertem Band.",
+    uz: "Girard-Perregaux 1791-yildan beri La Chaux-de-Fonds shahrida joylashgan va uchta oltin ko'prikli turbiyoni bilan mashhur. Bugungi eng taniqli modeli – sakkiz qirrali gardishli sport soati Laureato.",
+  },
+  "ulysse-nardin": {
+    en: "Ulysse Nardin began in 1846 making marine chronometers for ships' navigators. Today the brand is known for daring technology: the Freak, a watch with no dial and no crown, pioneered silicon parts in watchmaking. The Marine and Executive lines carry on the maritime heritage in a modern way.",
+    de: "Ulysse Nardin begann 1846 mit Marinechronometern für die Navigation auf Schiffen. Heute steht die Marke für mutige Technik: Die Freak, eine Uhr ohne Zifferblatt und ohne Krone, hat Silizium in der Uhrmacherei bekannt gemacht. Die Linien Marine und Executive führen das maritime Erbe modern fort.",
+    uz: "Ulysse Nardin 1846-yilda kemalar uchun dengiz xronometrlari bilan boshlagan. Bugun brend jasur texnologiyalar bilan mashhur: siferblati va tojisiz Freak soati soatsozlikda kremniy qismlarni ommalashtirdi.",
+  },
   "a-lange-sohne": {
     en: "Ferdinand Adolph Lange founded his manufacture in Glashütte, Saxony, in 1845; his great-grandson Walter Lange revived it in 1990. The Lange 1, with its off-centre dial and outsize date, and the Datograph chronograph are among the most admired watches of the modern era.",
     de: "Ferdinand Adolph Lange gründete seine Manufaktur 1845 in Glashütte in Sachsen; sein Urenkel Walter Lange erweckte sie 1990 wieder zum Leben. Die Lange 1 mit dezentralem Zifferblatt und Großdatum sowie der Chronograph Datograph zählen zu den meistbewunderten Uhren der Gegenwart.",

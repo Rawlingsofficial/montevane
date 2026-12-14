@@ -202,8 +202,8 @@ const de: Dictionary = {
   listing: {
     availabilityNote: "Auf Lager: Versand innerhalb weniger Werktage. Auf Bestellung: Wir besorgen das Stück für Sie, Versand innerhalb von 14 Tagen.",
     watchBrandTitle: "{brand} Uhren",
-    watchBrandMetaTitle: "Authentische {brand} Uhren kaufen",
-    watchBrandDescription: "Authentische {brand} Uhren, neu und gebraucht, jede vor dem Versand von unseren Spezialisten geprüft. Weltweiter Versand, 14 Tage Rückgabe.",
+    watchBrandMetaTitle: "{brand} Uhren kaufen – neu & gebraucht, Preise",
+    watchBrandDescription: "{brand} Uhren kaufen: neu und gebraucht, jede vor dem Versand von unseren Spezialisten geprüft. Endpreis inkl. Zoll & MwSt., versicherter Versand, 14 Tage kostenlose Rückgabe.",
     watchBrandIntro: "Jede {brand} Uhr wird vor dem Versand von unseren Authentifizierungsspezialisten geprüft: Gehäuse, Werk, Seriennummern und Papiere. Stücke mit dem Hinweis „Auf Lager“ gehen innerhalb weniger Tage raus; alle anderen beschaffen wir auf Bestellung und versenden sie innerhalb von 14 Tagen, mit derselben Garantie und voller Rückerstattung, falls ein Stück eine unabhängige Prüfung nicht besteht.",
     jewelryTypeMetaTitle: "{type} | Diamant- & Edelschmuck",
     jewelryTypeDescription: "Edelschmuck – {type}: natürliche Diamanten und Edelsteine, zertifiziert wo angegeben und vor dem Versand geprüft. Weltweiter Versand, 14 Tage Rückgabe.",
