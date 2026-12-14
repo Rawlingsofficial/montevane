@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { DdpBreakdown } from "@/components/products/DdpBreakdown";
+import { ddpShippingEur } from "@/lib/catalog/ddp";
+import { DDP_DE } from "@/lib/i18n/dictionaries/ddp-de";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
@@ -159,6 +162,9 @@ export default async function ProductPage({ params }: Props) {
             <span className={product.condition === "new" ? "text-emerald-700" : undefined}>{t.product.condition[product.condition]}</span>
           </p>
           <p className="mt-1.5 text-xs text-muted-foreground">{shippingLine}</p>
+          {locale === "de" && amounts.eur && (
+            <DdpBreakdown price={amounts.eur} shipping={ddpShippingEur(amounts.usd, amounts.eur)} category={product.categorySlug} labels={DDP_DE} />
+          )}
 
           <p className="mt-6 max-w-lg text-base leading-relaxed text-foreground/80">{product.shortDescription || product.description}</p>
 
