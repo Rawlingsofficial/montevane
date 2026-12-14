@@ -15,8 +15,8 @@ const en = {
     brandDescription: "Shop authentic {brand} from Montévane in Miami and Monaco — new and pre-owned, independently authenticated. Full refund if any item fails a third-party check.",
     collectionsTitle: "Collections — Exotic Hermès, HSS Special Orders & New Arrivals",
     collectionsDescription: "New arrivals, exotic Hermès, HSS special orders, pre-owned and rare pieces — curated edits from a Hermès specialist.",
-    contactTitle: "Contact Us — Miami Boutique & Monaco, WhatsApp, Telegram or Call",
-    contactDescription: "Visit our Miami boutique (4000 NE 1st Avenue), or reach Montévane on WhatsApp, Telegram, Signal, phone or email about a Hermès piece or a rare watch.",
+    contactTitle: "Contact Us — Miami Boutique & Monaco, WhatsApp, Telegram or Email",
+    contactDescription: "Visit our Miami boutique (4000 NE 1st Avenue), or reach Montévane on WhatsApp, Telegram or email about a Hermès piece or a rare watch.",
     aboutTitle: "About Montévane — Hermès & Rare Watches Specialist, Monaco & Miami",
     aboutDescription: "Montévane is based in Miami (Design District) and specialises in authentic Hermès and rare watches, delivered worldwide with a guarantee on every piece.",
     paymentTitle: "Payment, Shipping & 14-Day Returns",
@@ -378,7 +378,7 @@ const en = {
     sections: [
       {
         title: "1. Choose Buy now",
-        body: "Press Buy now on the piece and leave your details – or message us on WhatsApp, Telegram, Signal, text, phone or email. We confirm availability, condition and the final price.",
+        body: "Press Buy now on the piece and leave your details – or message us on WhatsApp, Telegram or email. We confirm availability, condition and the final price.",
       },
       {
         title: "No automatic checkout",
@@ -493,7 +493,7 @@ const en = {
       },
       {
         title: "Questions",
-        body: "Ask us for an item's certificate or extra photos before you buy — on WhatsApp, Telegram, Signal, by phone or email, or in person at our Miami boutique.",
+        body: "Ask us for an item's certificate or extra photos before you buy — on WhatsApp, Telegram or email, or in person at our Miami boutique.",
       },
     ],
   },

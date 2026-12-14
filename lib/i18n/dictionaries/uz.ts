@@ -14,8 +14,8 @@ const uz: Dictionary = {
     brandDescription: "Mayami va Monakodagi Montévane'dan original {brand} – yangi va ishlatilgan, mustaqil tekshirilgan. Uchinchi tomon tekshiruvidan o'tmasa, to'liq pul qaytariladi.",
     collectionsTitle: "Kolleksiyalar – ekzotik Hermès, HSS va yangi kelganlar",
     collectionsDescription: "Yangi kelganlar, ekzotik Hermès, HSS maxsus buyurtmalar, ishlatilgan va noyob buyumlar – Hermès mutaxassisi tanlovi.",
-    contactTitle: "Aloqa – Mayamidagi butik va Monako, WhatsApp, Telegram yoki qo'ng'iroq",
-    contactDescription: "Mayamidagi butikimizga (4000 NE 1st Avenue) keling yoki Montévane bilan WhatsApp, Telegram, Signal, telefon yoki email orqali bog'laning.",
+    contactTitle: "Aloqa – Mayamidagi butik va Monako, WhatsApp, Telegram yoki email",
+    contactDescription: "Mayamidagi butikimizga (4000 NE 1st Avenue) keling yoki Montévane bilan WhatsApp, Telegram yoki email orqali bog'laning.",
     aboutTitle: "Montévane haqida – Monako va Mayamidagi Hermès va soatlar mutaxassisi",
     aboutDescription: "Montévane Mayamida (Design District) joylashgan va original Hermès hamda noyob soatlarga ixtisoslashgan. Butun dunyoga yetkazib berish, har bir buyumga kafolat.",
     paymentTitle: "To'lov, yetkazib berish va 14 kun ichida qaytarish",
@@ -370,7 +370,7 @@ const uz: Dictionary = {
     sections: [
       {
         title: "1. „Hozir sotib olish“ni tanlang",
-        body: "Buyumda „Hozir sotib olish“ni bosing va ma'lumotlaringizni qoldiring – yoki WhatsApp, Telegram, Signal, SMS, telefon yoki email orqali yozing. Mavjudligi, holati va yakuniy narxini tasdiqlaymiz.",
+        body: "Buyumda „Hozir sotib olish“ni bosing va ma'lumotlaringizni qoldiring – yoki WhatsApp, Telegram yoki email orqali yozing. Mavjudligi, holati va yakuniy narxini tasdiqlaymiz.",
       },
       {
         title: "Avtomatik to'lov yo'q",
@@ -467,7 +467,7 @@ const uz: Dictionary = {
       { title: "Tekshiruvdan o'tmasa – to'liq pul qaytarish", body: "Agar tan olingan uchinchi tomon (brendning o'zi yoki akkreditatsiyalangan mustaqil ekspert) biz sotgan buyum original emasligini aniqlasa, hisobotni bizga yuboring. Buyumni qaytarib olamiz va narxning 100 foizini yetkazib berish bilan qaytaramiz." },
       { title: "14 kun ichida qaytarish", body: "Kafolatdan tashqari, har qanday buyumni yetkazilgandan keyin 14 kun ichida, taqilmagan va to'liq holda qaytarishingiz mumkin." },
       { title: "Pul qayerga qaytariladi", body: "Xavfsizlik uchun har qanday pul to'lov qilingan hisobning o'ziga – o'sha bank hisobi, karta yoki hamyonga qaytariladi. Boshqa hisobga hech qachon pul qaytarmaymiz." },
-      { title: "Savollar", body: "Xariddan oldin sertifikat yoki qo'shimcha rasmlarni so'rang – WhatsApp, Telegram, Signal, telefon yoki email orqali yoki Mayamidagi butikimizda." },
+      { title: "Savollar", body: "Xariddan oldin sertifikat yoki qo'shimcha rasmlarni so'rang – WhatsApp, Telegram yoki email orqali yoki Mayamidagi butikimizda." },
     ],
   },
   notFound: { title: "Sahifa topilmadi", body: "Siz qidirgan sahifa mavjud emas.", cta: "Do'konga qaytish" },

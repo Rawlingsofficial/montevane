@@ -75,6 +75,8 @@ async function entries(): Promise<Entry[]> {
     ...collections.map((c) => ({ path: `/collections/${c.slug}`, priority: 0.6 })),
     { path: "/authenticity", priority: 0.6, key: true },
     { path: "/payment-shipping", priority: 0.6, key: true },
+    // German-only shipping page (DDP for Germany, Austria, Switzerland).
+    { path: "/versand", priority: 0.6, key: true, locales: ["de"] as const },
     { path: "/contact", priority: 0.6, key: true },
     { path: "/sell", priority: 0.6 },
     { path: "/about", priority: 0.5, key: true },

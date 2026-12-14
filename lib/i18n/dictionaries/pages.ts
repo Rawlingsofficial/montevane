@@ -30,11 +30,11 @@ export const PAGES: Record<Locale, PageCopy> = {
         {
           eyebrow: "The Experience",
           title: "Personal service, in Miami or anywhere",
-          body: "See a piece in person at our Miami boutique, or talk to us on WhatsApp, Telegram, Signal or by phone. Pay securely by payment link, card or bank wire, receive it fully insured anywhere in the world, and return it within 14 days if it isn't right.",
+          body: "See a piece in person at our Miami boutique, or write to us on WhatsApp, Telegram or by email. Pay securely by payment link, card or bank wire, receive it fully insured anywhere in the world, and return it within 14 days if it isn't right.",
         },
       ],
       founderEyebrow: "Who You'll Deal With",
-      founderBody: "Every inquiry is answered personally — by message, by phone, or face to face at the boutique.",
+      founderBody: "Every inquiry is answered personally — by message or email, or face to face at the boutique.",
     },
     journal: {
       eyebrow: "The Journal",
@@ -77,11 +77,11 @@ export const PAGES: Record<Locale, PageCopy> = {
         {
           eyebrow: "Der Service",
           title: "Persönlich – in Miami oder überall",
-          body: "Sehen Sie Stücke in unserer Boutique in Miami oder schreiben Sie uns per WhatsApp, Telegram, Signal oder rufen Sie an. Sichere Zahlung per Zahlungslink, Karte oder Überweisung, voll versicherter Versand weltweit und 14 Tage Rückgabe.",
+          body: "Sehen Sie Stücke in unserer Boutique in Miami oder schreiben Sie uns per WhatsApp, Telegram oder E-Mail. Sichere Zahlung per Zahlungslink, Karte oder Überweisung, voll versicherter Versand weltweit und 14 Tage Rückgabe.",
         },
       ],
       founderEyebrow: "Ihr Ansprechpartner",
-      founderBody: "Jede Anfrage wird persönlich beantwortet – per Nachricht, Telefon oder direkt in der Boutique.",
+      founderBody: "Jede Anfrage wird persönlich beantwortet – per Nachricht, E-Mail oder direkt in der Boutique.",
     },
     journal: {
       eyebrow: "Das Journal",
@@ -124,11 +124,11 @@ export const PAGES: Record<Locale, PageCopy> = {
         {
           eyebrow: "Xizmat",
           title: "Mayamida yoki istalgan joyda shaxsiy xizmat",
-          body: "Mayamidagi butikimizda ko'ring yoki WhatsApp, Telegram, Signal orqali yozing. To'lov havolasi, karta yoki bank o'tkazmasi bilan xavfsiz to'lov, butun dunyoga sug'urtalangan yetkazib berish va 14 kun ichida qaytarish.",
+          body: "Mayamidagi butikimizda ko'ring yoki WhatsApp, Telegram yoki email orqali yozing. To'lov havolasi, karta yoki bank o'tkazmasi bilan xavfsiz to'lov, butun dunyoga sug'urtalangan yetkazib berish va 14 kun ichida qaytarish.",
         },
       ],
       founderEyebrow: "Siz bilan kim ishlaydi",
-      founderBody: "Har bir so'rovga shaxsan javob beriladi – xabar, telefon yoki butikda yuzma-yuz.",
+      founderBody: "Har bir so'rovga shaxsan javob beriladi – xabar, email yoki butikda yuzma-yuz.",
     },
     journal: {
       eyebrow: "Jurnal",

@@ -13,8 +13,8 @@ const de: Dictionary = {
     brandDescription: "Original {brand} von Montévane in Miami und Monaco – neu und gebraucht, unabhängig geprüft. Volle Rückerstattung, falls ein Stück eine Drittprüfung nicht besteht.",
     collectionsTitle: "Kollektionen – exotisches Hermès, HSS & Neuheiten",
     collectionsDescription: "Neuheiten, exotisches Hermès, HSS-Sonderanfertigungen, gebrauchte und seltene Stücke – kuratiert vom Hermès-Spezialisten.",
-    contactTitle: "Kontakt – Boutique in Miami & Monaco, WhatsApp, Telegram oder Anruf",
-    contactDescription: "Besuchen Sie unsere Boutique in Miami (4000 NE 1st Avenue) oder schreiben Sie Montévane per WhatsApp, Telegram, Signal, Telefon oder E-Mail.",
+    contactTitle: "Kontakt – Boutique in Miami & Monaco, WhatsApp, Telegram oder E-Mail",
+    contactDescription: "Besuchen Sie unsere Boutique in Miami (4000 NE 1st Avenue) oder schreiben Sie Montévane per WhatsApp, Telegram oder E-Mail.",
     aboutTitle: "Über Montévane – Hermès- & Uhrenspezialist in Monaco & Miami",
     aboutDescription: "Montévane sitzt in Miami (Design District) und ist auf originales Hermès und seltene Uhren spezialisiert – mit weltweitem Versand und Garantie auf jedes Stück.",
     paymentTitle: "Zahlung, Versand & 14 Tage Rückgabe",
@@ -369,7 +369,7 @@ const de: Dictionary = {
     sections: [
       {
         title: "1. „Jetzt kaufen“ wählen",
-        body: "Klicken Sie beim Stück auf „Jetzt kaufen“ und hinterlassen Sie Ihre Daten – oder schreiben Sie uns per WhatsApp, Telegram, Signal, SMS, Telefon oder E-Mail. Wir bestätigen Verfügbarkeit, Zustand und Endpreis.",
+        body: "Klicken Sie beim Stück auf „Jetzt kaufen“ und hinterlassen Sie Ihre Daten – oder schreiben Sie uns per WhatsApp, Telegram oder E-Mail. Wir bestätigen Verfügbarkeit, Zustand und Endpreis.",
       },
       {
         title: "Kein automatischer Checkout",
@@ -466,7 +466,7 @@ const de: Dictionary = {
       { title: "Volle Rückerstattung bei nicht bestandener Prüfung", body: "Stellt ein anerkannter Dritter (die Marke selbst oder ein akkreditierter unabhängiger Experte) fest, dass ein von uns verkauftes Stück nicht echt ist, senden Sie uns den Bericht. Wir nehmen das Stück zurück und erstatten 100 % des Preises inklusive Versand." },
       { title: "14 Tage Rückgabe", body: "Unabhängig von der Garantie können Sie jedes Stück innerhalb von 14 Tagen nach Lieferung zurückgeben, sofern es ungetragen und vollständig mit Etiketten, Zubehör und Verpackung zurückkommt." },
       { title: "Wohin Erstattungen gehen", body: "Zu Ihrer Sicherheit wird jede Erstattung auf dasselbe Konto zurückgezahlt, von dem die Zahlung kam – dasselbe Bankkonto, dieselbe Karte oder Wallet. Erstattungen auf andere Konten nehmen wir nie vor." },
-      { title: "Fragen", body: "Fragen Sie vor dem Kauf nach dem Zertifikat oder weiteren Fotos – per WhatsApp, Telegram, Signal, Telefon oder E-Mail, oder persönlich in unserer Boutique in Miami." },
+      { title: "Fragen", body: "Fragen Sie vor dem Kauf nach dem Zertifikat oder weiteren Fotos – per WhatsApp, Telegram oder E-Mail, oder persönlich in unserer Boutique in Miami." },
     ],
   },
   notFound: { title: "Seite nicht gefunden", body: "Die gesuchte Seite existiert nicht.", cta: "Zurück zum Shop" },

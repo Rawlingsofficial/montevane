@@ -164,7 +164,12 @@ export default async function ProductPage({ params }: Props) {
           </p>
           <p className="mt-1.5 text-xs text-muted-foreground">{shippingLine}</p>
           {locale === "de" && amounts.eur && (
-            <DdpBreakdown price={amounts.eur} shipping={ddpShippingEur(amounts.usd, amounts.eur)} category={product.categorySlug} labels={DDP_DE} />
+            <>
+              <DdpBreakdown price={amounts.eur} shipping={ddpShippingEur(amounts.usd, amounts.eur)} category={product.categorySlug} labels={DDP_DE} />
+              <Link href={localePath(locale, "/versand")} className="mt-2 inline-block text-xs underline underline-offset-4 hover:text-[var(--gold)]">
+                Versand, Zoll &amp; Rückgabe nach Deutschland, Österreich &amp; Schweiz
+              </Link>
+            </>
           )}
 
           <p className="mt-6 max-w-lg text-base leading-relaxed text-foreground/80">{product.shortDescription || product.description}</p>
