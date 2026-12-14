@@ -17,6 +17,7 @@ import { ListingFilters, type FilterLabels } from "@/components/shop/ListingFilt
 import { EMPTY_QUERY, hasQuery, queryString, type ListingQuery } from "@/lib/catalog/filters";
 import { BAG_SUB_CATEGORIES, BRAND_SUBCATEGORIES, JEWELRY_TYPES } from "@/lib/catalog/taxonomy";
 import { BAG_COPY, allWatchesCopy, conditionCopy } from "@/lib/catalog/listing-copy";
+import { DE_LANDING } from "@/lib/catalog/de-landing";
 import {
   getCategories,
   getContactChannels,
@@ -50,6 +51,9 @@ async function categoryCopy(slug: string, locale: Locale): Promise<Copy | null> 
   const category = (await getCategories()).find((c) => c.slug === slug);
   if (!category) return null;
   const known = t.categories[slug];
+  // German Birkin / Kelly pages: search title, snippet and intro tuned to German searches.
+  const de = locale === "de" ? DE_LANDING[slug] : undefined;
+  if (known && de) return { ...known, metaTitle: de.metaTitle, metaDescription: de.metaDescription, intro: de.intro };
   if (known) return known;
   const title = fmt(t.meta.brandTitle, { brand: category.name });
   return { name: category.name, title: category.name, metaTitle: title, metaDescription: fmt(t.meta.brandDescription, { brand: category.name }), intro: "" };
@@ -275,6 +279,44 @@ export async function CategoryListing({
           </div>
         )}
 
+        {page === 1 && !filtered && !sub && locale === "de" && DE_LANDING[category] && (
+          <section className="mt-16 grid max-w-5xl gap-12 lg:grid-cols-[3fr_2fr]">
+            <div>
+              <h2 className="text-2xl">{DE_LANDING[category].sizesTitle}</h2>
+              <table className="mt-6 w-full text-left text-sm">
+                <thead className="text-xs tracking-[0.1em] text-muted-foreground uppercase">
+                  <tr className="border-b border-border">
+                    <th className="py-2 pr-4 font-normal">Größe</th>
+                    <th className="py-2 pr-4 font-normal">Maße</th>
+                    <th className="py-2 font-normal">Was hineinpasst</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-border">
+                  {DE_LANDING[category].sizes.map((row) => (
+                    <tr key={row.size}>
+                      <td className="py-3 pr-4 align-top font-medium whitespace-nowrap">{row.size}</td>
+                      <td className="py-3 pr-4 align-top whitespace-nowrap text-foreground/80">{row.cm}</td>
+                      <td className="py-3 align-top text-foreground/80">{row.fits}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <nav aria-label={DE_LANDING[category].linksTitle}>
+              <h2 className="text-2xl">{DE_LANDING[category].linksTitle}</h2>
+              <ul className="mt-6 space-y-3 text-sm">
+                {DE_LANDING[category].links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.en ? l.href : localePath(locale, l.href)} hrefLang={l.en ? "en" : undefined} className="underline underline-offset-4 hover:text-[var(--gold)]">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </section>
+        )}
+
         {page === 1 && !filtered && !sub && WORN[category] && (
           <OwnPhotos
             eyebrow={t.ours.wornEyebrow}
@@ -295,7 +337,12 @@ export async function CategoryListing({
           </Link>
         )}
 
-        {page === 1 && !filtered && <ListingFaq title={t.ui.faqTitle} items={t.ui.faq[faqFor(category)]} />}
+        {page === 1 && !filtered && (
+          <ListingFaq
+            title={t.ui.faqTitle}
+            items={[...(locale === "de" && !sub ? (DE_LANDING[category]?.faq ?? []) : []), ...t.ui.faq[faqFor(category)]]}
+          />
+        )}
 
         {page === 1 && !filtered && <Waitlist item={copy.name} labels={t.waitlist} className="mt-16 max-w-3xl" />}
 
