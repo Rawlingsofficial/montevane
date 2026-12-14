@@ -17,7 +17,7 @@ export type DeLanding = {
 
 export const DE_LANDING: Record<string, DeLanding> = {
   "birkin-bags": {
-    metaTitle: "Hermès Birkin Bag kaufen – Birkin 25, 30 & 35, Original | Montévane",
+    metaTitle: "Hermès Birkin Bag kaufen – Birkin 25, 30 & 35, Original",
     metaDescription:
       "Original Hermès Birkin Taschen kaufen: Birkin 25, 30 und 35 in Togo, Epsom und Exoten, neu und gebraucht. Endpreis inkl. Zoll & MwSt., versicherter Versand nach Deutschland.",
     intro: `Die Birkin ist die bekannteste Handtasche der Welt. Sie entstand 1984, als Hermès-Chef Jean-Louis Dumas auf einem Flug neben der Schauspielerin Jane Birkin saß und mit ihr eine Tasche skizzierte, die groß, elegant und praktisch zugleich sein sollte. Bis heute wird jede Birkin von einer einzigen Kunsthandwerkerin oder einem Kunsthandwerker in Frankreich gefertigt – rund 18 Stunden Handarbeit pro Tasche.
@@ -75,7 +75,7 @@ So funktioniert der Kauf bei uns: Taschen mit „Auf Lager“ gehen innerhalb we
   },
 
   "kelly-bags": {
-    metaTitle: "Hermès Kelly Bag kaufen – Kelly 25, 28 & Mini II, Original | Montévane",
+    metaTitle: "Hermès Kelly Bag kaufen – Kelly 25, 28 & Mini II, Original",
     metaDescription:
       "Original Hermès Kelly Taschen kaufen: Kelly 25, 28, Mini II und Pochette, Sellier und Retourné, neu und gebraucht. Endpreis inkl. Zoll & MwSt., versicherter Versand nach Deutschland.",
     intro: `Die Kelly ist die älteste Ikone von Hermès. Als „Sac à dépêches“ gab es sie schon in den 1930er Jahren – berühmt wurde sie 1956, als Grace Kelly, frisch Fürstin von Monaco, die Tasche vor ihren Bauch hielt, um ihre Schwangerschaft vor den Fotografen zu verbergen. Seitdem trägt sie ihren Namen.
