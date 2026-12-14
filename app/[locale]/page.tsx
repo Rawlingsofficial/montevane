@@ -7,6 +7,7 @@ import { FeaturedCollections } from "@/components/home/FeaturedCollections";
 import { Hero } from "@/components/home/Hero";
 import { HomeLandings } from "@/components/home/HomeLandings";
 import { InOurHands } from "@/components/home/InOurHands";
+import { InStockNow } from "@/components/home/InStockNow";
 import { ShopByCategory } from "@/components/home/ShopByCategory";
 import { WhyShopWithUs } from "@/components/home/WhyShopWithUs";
 import { getDictionary } from "@/lib/i18n";
@@ -28,6 +29,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
     <>
       <Hero locale={locale} />
       <HomeLandings locale={locale} />
+      <InStockNow locale={locale} />
       <ShopByCategory locale={locale} />
       <BestSellers locale={locale} />
       <InOurHands locale={locale} />

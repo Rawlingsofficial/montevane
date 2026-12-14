@@ -57,6 +57,7 @@ async function entries(): Promise<Entry[]> {
   return [
     { path: "/", priority: 1, key: true },
     { path: "/products", priority: 0.9, key: true },
+    { path: "/in-stock", priority: 0.9, key: true },
     ...categories.map((c) => ({ path: `/shop/${c.slug}`, priority: 0.9, key: true })),
     ...subcategories.flat().map((path) => ({ path, priority: 0.8 })),
     ...models.map((m) => ({ path: `/models/${m.slug}`, priority: 0.9, key: true })),

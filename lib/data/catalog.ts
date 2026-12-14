@@ -134,6 +134,8 @@ export type ProductFilter = {
   maxPrice?: number;
   /** Only pieces that can be bought now (in stock or pre-order). */
   available?: boolean;
+  /** Only pieces marked In stock (ready to ship). */
+  inStock?: boolean;
   limit?: number;
   offset?: number;
 };
@@ -157,7 +159,8 @@ function filterWhere(filter: ProductFilter) {
     filter.excludeSlug ? ne(p.slug, filter.excludeSlug) : undefined,
     filter.minPrice != null ? sql`${p.price} >= ${filter.minPrice}` : undefined,
     filter.maxPrice != null ? sql`${p.price} < ${filter.maxPrice}` : undefined,
-    filter.available ? sql`${p.availabilityStatus} in ('in_stock', 'pre_order')` : undefined
+    filter.available ? sql`${p.availabilityStatus} in ('in_stock', 'pre_order')` : undefined,
+    filter.inStock ? eq(p.availabilityStatus, "in_stock") : undefined
   );
 }
 
