@@ -73,6 +73,7 @@ export type RegionalPrices = Partial<Record<"GBP" | "EUR", number>>;
 export type ProductLocaleFields = {
   name?: string;
   description?: string;
+  shortDescription?: string;
   metaTitle?: string;
   metaDescription?: string;
   focusKeyword?: string;

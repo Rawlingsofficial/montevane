@@ -86,7 +86,7 @@ function toStoreProduct(row: ProductRow, locale: Locale): StoreProduct {
     promoStartsAt: row.promoStartsAt,
     promoEndsAt: row.promoEndsAt,
     featured: row.featured,
-    shortDescription: row.shortDescription,
+    shortDescription: local.shortDescription || row.shortDescription,
     modifications: row.modifications,
     facets: row.facets,
     specs: row.specs,

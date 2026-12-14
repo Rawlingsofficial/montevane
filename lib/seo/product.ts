@@ -22,7 +22,7 @@ function templates(p: SeoInput, locale: Locale) {
     case "de":
       return {
         title: `${item} kaufen – Original${used ? ", gebraucht" : ""}`,
-        description: `Original ${item}${p.color ? ` in ${p.color}` : ""} kaufen. Zustand: ${condition}. Echtheit geprüft, versicherter Versand nach Deutschland, Österreich & Schweiz. Zahlung per Überweisung, Krypto oder Karte.`,
+        description: `Original ${item}${p.color ? ` in ${p.color}` : ""} kaufen. Zustand: ${condition}. Echtheit geprüft, versicherter Versand nach Deutschland, Österreich & Schweiz – Zoll und Einfuhrumsatzsteuer im Endpreis enthalten.`,
       };
     case "uz":
       return {

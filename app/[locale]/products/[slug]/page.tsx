@@ -2,6 +2,7 @@ import Link from "next/link";
 import { DdpBreakdown } from "@/components/products/DdpBreakdown";
 import { ddpShippingEur } from "@/lib/catalog/ddp";
 import { DDP_DE } from "@/lib/i18n/dictionaries/ddp-de";
+import { specLabelDe, specValueDe } from "@/lib/i18n/spec-de";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
@@ -262,8 +263,8 @@ export default async function ProductPage({ params }: Props) {
                 <dl className="divide-y divide-border">
                   {rows.map((row) => (
                     <div key={row.label} className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-4 py-2.5 text-sm">
-                      <dt className="text-muted-foreground">{row.label}</dt>
-                      <dd>{row.value}</dd>
+                      <dt className="text-muted-foreground">{locale === "de" ? specLabelDe(row.label) : row.label}</dt>
+                      <dd>{locale === "de" ? specValueDe(row.value) : row.value}</dd>
                     </div>
                   ))}
                 </dl>
