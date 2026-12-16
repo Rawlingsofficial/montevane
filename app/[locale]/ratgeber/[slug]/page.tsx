@@ -15,7 +15,7 @@ import { RATGEBER, getRatgeber, type RBlock } from "@/lib/ratgeber";
 import { absoluteUrl, pageMetadata } from "@/lib/seo/metadata";
 
 // German buying guides — German only (other languages 404).
-export const revalidate = 3600;
+export const revalidate = 86400;
 export const dynamicParams = false;
 
 export function generateStaticParams() {

@@ -39,9 +39,9 @@ import { INSPECTION } from "@/lib/catalog/ours";
 // static until an admin save revalidates them.
 export const dynamic = "force-static";
 export const dynamicParams = true;
-// Refreshed every 6 hours so promo end dates and the "Ships by" date stay
-// current without a save (hourly cost 6× the rebuilds for no visible gain).
-export const revalidate = 21600;
+// Refreshed once a day so promo end dates and the "Ships by" date stay
+// current without a save; admin saves revalidate at once. Kept low to save hosting usage.
+export const revalidate = 86400;
 
 // Only the newest pieces are pre-rendered at build (hundreds of product pages ×
 // three languages would exhaust the database pool); the rest render on first
@@ -63,7 +63,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /**
  * "28 November 2026": to-order pieces ship within 14 days. The page is cached
- * for up to 6 hours, so count from the end of that window — the date shown is
+ * for up to 24 hours, so count from the end of that window — the date shown is
  * never earlier than 14 days from the visit.
  */
 function shipsByDate(locale: string): string {

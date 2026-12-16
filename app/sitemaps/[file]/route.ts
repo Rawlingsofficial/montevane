@@ -4,7 +4,7 @@ import type { Locale } from "@/lib/i18n/config";
 // /sitemaps/priority.xml plus one sitemap per language (/sitemaps/en.xml, …), listed in /sitemap.xml.
 // Built ahead and served from cache; rebuilt hourly for new products.
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 43200;
 export const dynamicParams = false;
 
 export function generateStaticParams() {

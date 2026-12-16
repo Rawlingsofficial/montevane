@@ -9,7 +9,7 @@ import { resolveLocale } from "@/lib/i18n/server";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 // Every piece marked In stock, grouped — one crawlable page that links them all.
-export const revalidate = 3600;
+export const revalidate = 21600;
 
 const GROUPS: { key: string; categories: string[] }[] = [
   { key: "bags", categories: ["birkin-bags", "kelly-bags"] },

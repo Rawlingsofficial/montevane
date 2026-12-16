@@ -6,7 +6,7 @@ import { buildFeed, channelFiles, findChannel } from "@/lib/feeds/channels";
 // platform. Rebuilt hourly so new, sold and repriced pieces reach them without
 // anyone uploading anything. Each is also offered gzipped (.gz).
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 21600;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
