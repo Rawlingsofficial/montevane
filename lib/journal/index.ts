@@ -51,3 +51,10 @@ export function readingMinutes(post: Post): number {
   const words = [...post.intro, ...post.sections.flatMap((s) => [s.heading, ...s.blocks.map(text)]), ...post.faq.flatMap((f) => [f.q, f.a])].join(" ").split(/\s+/).length;
   return Math.max(1, Math.round(words / 220));
 }
+
+/** False for a link to a journal post that is scheduled but not published yet (it would 404). */
+export function isLiveHref(href: string, now = new Date()): boolean {
+  const m = /^\/journal\/([^/?#]+)/.exec(href);
+  if (!m || m[1] === "topic") return true;
+  return getPost(m[1], now) !== null;
+}

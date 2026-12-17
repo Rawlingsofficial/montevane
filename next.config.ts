@@ -52,6 +52,13 @@ const nextConfig: NextConfig = {
         destination: "https://www.montevane.com/:path",
         permanent: true,
       },
+      // German-only pages: the English and Uzbek addresses (reached from the
+      // language switcher or guessed) go to the German page instead of a 404.
+      { source: "/:locale(uz)?/versand", destination: "/de/versand", permanent: true },
+      { source: "/:locale(uz)?/ratgeber/:path*", destination: "/de/ratgeber/:path*", permanent: true },
+      { source: "/:locale(uz)?/ratgeber", destination: "/de/ratgeber", permanent: true },
+      // Common guesses for the contact page.
+      { source: "/:locale(de|uz)?/contact-us", destination: "/:locale/contact", permanent: true },
       ...MOVED.flatMap(([from, to]) => [
         { source: from, destination: to, permanent: true },
         { source: `/:locale(de|uz)${from}`, destination: `/:locale${to}`, permanent: true },

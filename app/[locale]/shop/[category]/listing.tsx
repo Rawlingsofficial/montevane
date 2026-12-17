@@ -55,7 +55,7 @@ import {
   type OwnPhoto,
   WATCHES_WORN,
 } from "@/lib/catalog/ours";
-import { guideFor } from "@/lib/journal";
+import { guideFor, isLiveHref } from "@/lib/journal";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 // Shared by /shop/[category], /shop/[category]/[sub] and their /page/[n] routes.
@@ -476,7 +476,7 @@ export async function CategoryListing({
               <nav aria-label={lp.linksTitle}>
                 <h2 className="text-2xl">{lp.linksTitle}</h2>
                 <ul className="mt-6 space-y-3 text-sm">
-                  {lp.links.map((l) => (
+                  {lp.links.filter((l) => isLiveHref(l.href)).map((l) => (
                     <li key={l.href}>
                       <Link
                         href={l.en ? l.href : localePath(locale, l.href)}
