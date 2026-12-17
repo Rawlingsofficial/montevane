@@ -11,6 +11,11 @@ const MOVED: [string, string][] = [
   ["/models/louis-vuitton-neverfull", "/brands/hermes"],
   ["/models/louis-vuitton-speedy", "/brands/hermes"],
   ["/models/goyard-tote", "/brands/hermes"],
+  // Demo products from the first version of the site (still known to Google).
+  ["/products/hermes-birkin-25-togo", "/shop/birkin-bags"],
+  ["/products/lv-neverfull-mm-monogram", "/brands/hermes"],
+  ["/products/chanel-classic-flap-black", "/brands/hermes"],
+  ["/products/dior-lady-dior-medium", "/brands/hermes"],
   // Product imported with a wrong brand prefix in its address.
   ["/products/audemars-piguet-kelly-pochette-swift-rose-sakura-phw", "/products/hermes-kelly-pochette-swift-rose-sakura-phw"],
   // Early placeholder journal posts, replaced by the buying guides.
