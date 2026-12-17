@@ -160,12 +160,9 @@ export async function Footer({ locale, channels }: { locale: Locale; channels: C
 
         <div className="mt-16 space-y-6 border-t border-white/10 pt-8">
           <PaymentMethods label={t.ui.weAccept} tone="dark" />
-          <div className="space-y-1.5 text-xs text-white/50">
-            <p>
-              © {new Date().getFullYear()} {LEGAL_NAME}. {t.footer.rights}
-            </p>
-            <p>{LEGAL[locale].footerNote}</p>
-          </div>
+          <p className="text-xs text-white/50">
+            © {new Date().getFullYear()} {LEGAL_NAME}. {t.footer.rights}
+          </p>
         </div>
       </div>
     </footer>

@@ -64,11 +64,6 @@ export default async function LegalPage({ params }: PageProps<"/[locale]/legal">
         </section>
 
         <section>
-          <h2 className="text-xl text-foreground">{l.independentTitle}</h2>
-          <p className="mt-3">{l.independentBody}</p>
-        </section>
-
-        <section>
           <h2 className="text-xl text-foreground">{l.trademarksTitle}</h2>
           <p className="mt-3">{l.trademarksBody}</p>
         </section>
