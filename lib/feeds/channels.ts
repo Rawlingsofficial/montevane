@@ -49,6 +49,11 @@ export const GOOGLE_SHOPPING_SKUS = [
   "MV-H390", "MV-H391", "MV-H393", // cashmere shawls 140
   "MV-W1806", // Omega Speedmaster "Green Moonshine"
   "MV-W1816", // Panerai Luminor PAM00389
+  // 2026-12-20 batch 4: first Rolex — plain in-stock references only (no nicknamed models yet)
+  "MV-W0022", // Oyster Perpetual 41 124300 green
+  "MV-W0113", // Oyster Perpetual 36 126000 beige
+  "MV-W0108", // Datejust 36 126234 black diamond dial
+  "MV-W0143", // Datejust 41 126300 green ombre
 ];
 
 export const CHANNELS: Channel[] = [
