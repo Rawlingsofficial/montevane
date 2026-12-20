@@ -68,7 +68,7 @@ export const post: Post = {
           table: {
             head: ["Step", "What happens"],
             rows: [
-              ["Enquire", "Contact us about a piece – by form, WhatsApp, phone or email."],
+              ["Enquire", "Contact us about a piece – by form, Telegram or email."],
               ["Confirm", "A specialist confirms availability, condition, extra photos or videos, and the final price including any duties."],
               ["Pay", "By bank wire, card, crypto or a secure payment link – arranged directly with us."],
               ["Receive", "Insured express delivery with signature, complimentary over $5,000."],

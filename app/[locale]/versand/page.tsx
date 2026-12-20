@@ -213,8 +213,7 @@ export default async function VersandPage({ params }: PageProps<"/[locale]/versa
         <section>
           <h2 className={h2}>Fragen zu Ihrer Lieferung?</h2>
           <p className={p}>
-            Schreiben Sie uns{channels.whatsapp ? " per WhatsApp" : ""}
-            {channels.telegram ? ", Telegram" : ""}
+            Schreiben Sie uns{channels.telegram ? " per Telegram" : ""}
             {channels.email ? (
               <>
                 {" "}oder an{" "}

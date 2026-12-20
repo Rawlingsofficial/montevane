@@ -7,7 +7,7 @@ import { useMemo, useState, useSyncExternalStore } from "react";
 import { submitInquiry } from "@/lib/actions/inquiries";
 import { track } from "@/lib/analytics";
 import type { Dictionary } from "@/lib/i18n/dictionaries/en";
-import { DIAL_CODES, MAIN_MARKETS, TEXT_COUNTRIES, countryFlag } from "@/lib/phone";
+import { DIAL_CODES, MAIN_MARKETS, countryFlag } from "@/lib/phone";
 import { cn } from "@/lib/utils";
 
 const fieldClass =
@@ -26,11 +26,9 @@ const KEEPS_ZERO = new Set(["IT", "SM", "VA"]);
 const OTHER = "OTHER";
 const MAIN = new Set<string>(MAIN_MARKETS);
 
-type Reach = "whatsapp" | "sms" | "imessage" | "telegram";
-// +1 numbers (US, Canada, Puerto Rico) reach our texting line; everyone
-// else picks the app our team messages them on.
-const NORTH_AMERICA: Reach[] = ["sms", "whatsapp"];
-const ELSEWHERE: Reach[] = ["whatsapp", "imessage", "telegram"];
+// We reply on Telegram (needs the visitor's phone number) or by email only.
+type Reach = "telegram" | "email";
+const OPTIONS: Reach[] = ["telegram", "email"];
 
 const noSubscribe = () => () => {};
 function browserRegion() {
@@ -97,11 +95,10 @@ export function InquiryForm({
   const [number, setNumber] = useState("");
 
   const [title, setTitle] = useState("");
-  // Email is always taken; on top, a personal line whose choices follow the
-  // phone's country. The first choice is the default.
-  const options = TEXT_COUNTRIES.has(dialIso) ? NORTH_AMERICA : ELSEWHERE;
-  const [chosen, setReach] = useState<Reach | null>(null);
-  const reach: Reach = chosen && options.includes(chosen) ? chosen : options[0];
+  // Email is always taken; Telegram also needs the phone number.
+  const options = OPTIONS;
+  const [reach, setReach] = useState<Reach>(OPTIONS[0]);
+  const needsPhone = reach === "telegram";
   const [showNote, setShowNote] = useState(noteOpen);
 
   function changeNumber(raw: string) {
@@ -139,10 +136,10 @@ export function InquiryForm({
     const result = await submitInquiry({
       name: title ? `${title} ${name}` : name,
       email: get("email"),
-      phone: fullPhone(),
+      phone: needsPhone ? fullPhone() : "",
       country: (purchase && get("delivery_country")) || (countryIso ? countryName(countryIso) : ""),
       message: address ? `${t.delivery.title}:\n${address}${note ? `\n\n${note}` : ""}` : note,
-      contact_methods: [reach, "email"],
+      contact_methods: needsPhone ? ["telegram", "email"] : ["email"],
       product_id: product?.id ?? "",
       product_name: product?.name ?? "",
     });
@@ -224,63 +221,65 @@ export function InquiryForm({
         </div>
       </div>
 
-      <div>
-        <span className={labelClass}>{t.phone} *</span>
-        <div className="flex gap-2">
-          {/* Closed, the picker shows just flag + code; open, the full names. */}
-          <div className={cn(fieldClass, "relative flex w-[7.5rem] shrink-0 items-center justify-between gap-1 focus-within:border-[var(--gold)]")}>
-            <span aria-hidden="true" className="truncate">
-              {dialIso && dialIso !== OTHER ? `${countryFlag(dialIso)} +${DIAL_CODES[dialIso]}` : dialIso === OTHER ? "🌐" : "+"}
-            </span>
-            <ChevronDown aria-hidden="true" className="size-4 shrink-0 text-muted-foreground" />
-            <select
-              aria-label={t.phoneCode}
-              required
-              value={dialIso}
-              onChange={(e) => {
-                setPicked(e.target.value);
-                if (e.target.value === OTHER) setCustomCode("");
-              }}
-              autoComplete="tel-country-code"
-              className="absolute inset-0 cursor-pointer opacity-0"
-            >
-              <option value="">{t.phoneCode}</option>
-              {MAIN_MARKETS.map((iso) => (
-                <option key={iso} value={iso}>
-                  {countryFlag(iso)} +{DIAL_CODES[iso]} {countryName(iso)}
-                </option>
-              ))}
-              <option value={OTHER}>{t.otherCountry}</option>
-            </select>
-          </div>
-          {dialIso === OTHER && (
+      {needsPhone && (
+        <div>
+          <span className={labelClass}>{t.phone} *</span>
+          <div className="flex gap-2">
+            {/* Closed, the picker shows just flag + code; open, the full names. */}
+            <div className={cn(fieldClass, "relative flex w-[7.5rem] shrink-0 items-center justify-between gap-1 focus-within:border-[var(--gold)]")}>
+              <span aria-hidden="true" className="truncate">
+                {dialIso && dialIso !== OTHER ? `${countryFlag(dialIso)} +${DIAL_CODES[dialIso]}` : dialIso === OTHER ? "🌐" : "+"}
+              </span>
+              <ChevronDown aria-hidden="true" className="size-4 shrink-0 text-muted-foreground" />
+              <select
+                aria-label={t.phoneCode}
+                required
+                value={dialIso}
+                onChange={(e) => {
+                  setPicked(e.target.value);
+                  if (e.target.value === OTHER) setCustomCode("");
+                }}
+                autoComplete="tel-country-code"
+                className="absolute inset-0 cursor-pointer opacity-0"
+              >
+                <option value="">{t.phoneCode}</option>
+                {MAIN_MARKETS.map((iso) => (
+                  <option key={iso} value={iso}>
+                    {countryFlag(iso)} +{DIAL_CODES[iso]} {countryName(iso)}
+                  </option>
+                ))}
+                <option value={OTHER}>{t.otherCountry}</option>
+              </select>
+            </div>
+            {dialIso === OTHER && (
+              <input
+                aria-label={t.phoneCode}
+                required
+                inputMode="numeric"
+                autoComplete="tel-country-code"
+                value={code ? `+${code}` : ""}
+                onChange={(e) => setCustomCode(e.target.value.replace(/\D/g, "").slice(0, 4))}
+                placeholder="+…"
+                className={cn(fieldClass, "w-20 shrink-0")}
+              />
+            )}
             <input
-              aria-label={t.phoneCode}
+              name="phone"
+              type="tel"
               required
-              inputMode="numeric"
-              autoComplete="tel-country-code"
-              value={code ? `+${code}` : ""}
-              onChange={(e) => setCustomCode(e.target.value.replace(/\D/g, "").slice(0, 4))}
-              placeholder="+…"
-              className={cn(fieldClass, "w-20 shrink-0")}
+              aria-label={t.phoneNumber}
+              inputMode="tel"
+              autoComplete="tel-national"
+              value={number}
+              onChange={(e) => changeNumber(e.target.value)}
+              placeholder={code ? `+${code} …` : "7700 900123"}
+              pattern="[\d\s()\-]{4,}"
+              className={fieldClass}
+              suppressHydrationWarning
             />
-          )}
-          <input
-            name="phone"
-            type="tel"
-            required
-            aria-label={t.phoneNumber}
-            inputMode="tel"
-            autoComplete="tel-national"
-            value={number}
-            onChange={(e) => changeNumber(e.target.value)}
-            placeholder={code ? `+${code} …` : "7700 900123"}
-            pattern="[\d\s()\-]{4,}"
-            className={fieldClass}
-            suppressHydrationWarning
-          />
+          </div>
         </div>
-      </div>
+      )}
 
       {purchase && (
         <fieldset className="space-y-5">

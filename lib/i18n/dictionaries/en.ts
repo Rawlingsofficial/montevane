@@ -15,8 +15,8 @@ const en = {
     brandDescription: "Shop authentic {brand} from Montévane in Miami and Monaco — new and pre-owned, independently authenticated. Full refund if any item fails a third-party check.",
     collectionsTitle: "Collections — Exotic Hermès, HSS Special Orders & New Arrivals",
     collectionsDescription: "New arrivals, exotic Hermès, HSS special orders, pre-owned and rare pieces — curated edits from a Hermès specialist.",
-    contactTitle: "Contact Us — Miami Boutique & Monaco, WhatsApp, Telegram or Email",
-    contactDescription: "Visit our Miami boutique (4000 NE 1st Avenue), or reach Montévane on WhatsApp, Telegram or email about a Hermès piece or a rare watch.",
+    contactTitle: "Contact Us — Miami Boutique & Monaco, Telegram or Email",
+    contactDescription: "Visit our Miami boutique (4000 NE 1st Avenue), or reach Montévane on Telegram or by email about a Hermès piece or a rare watch.",
     aboutTitle: "About Montévane — Hermès & Rare Watches Specialist, Monaco & Miami",
     aboutDescription: "Montévane is based in Miami (Design District) and specialises in authentic Hermès and rare watches, delivered worldwide with a guarantee on every piece.",
     paymentTitle: "Payment, Shipping & 14-Day Returns",
@@ -386,7 +386,7 @@ const en = {
     sections: [
       {
         title: "1. Choose Buy now",
-        body: "Press Buy now on the piece and leave your details – or message us on WhatsApp, Telegram or email. We confirm availability, condition and the final price.",
+        body: "Press Buy now on the piece and leave your details – or message us on Telegram or by email. We confirm availability, condition and the final price.",
       },
       {
         title: "No automatic checkout",
@@ -414,10 +414,10 @@ const en = {
     name: "Full name *",
     titles: ["Mr", "Mrs", "Ms"],
     titleLabel: "Title",
-    reach: "How should we message you?",
+    reach: "How should we contact you?",
     reachLabels: { email: "Email", whatsapp: "WhatsApp", sms: "Text / iMessage", imessage: "iMessage", telegram: "Telegram" } as Record<string, string>,
     textOnlyNorthAmerica: "Text is for US and Canadian numbers.",
-    viaLabels: { whatsapp: "on WhatsApp", sms: "by text message", imessage: "on iMessage", telegram: "on Telegram" } as Record<string, string>,
+    viaLabels: { telegram: "on Telegram", email: "by email" } as Record<string, string>,
     noPayment: "No payment now. We hold the piece while we confirm the details with you.",
     delivery: { title: "Delivery address", street: "Street address", city: "City", region: "State / region", postal: "Postal code", country: "Country" },
     keepBrowsing: "Keep browsing",
@@ -501,7 +501,7 @@ const en = {
       },
       {
         title: "Questions",
-        body: "Ask us for an item's certificate or extra photos before you buy — on WhatsApp, Telegram or email, or in person at our Miami boutique.",
+        body: "Ask us for an item's certificate or extra photos before you buy — on Telegram or by email, or in person at our Miami boutique.",
       },
     ],
   },

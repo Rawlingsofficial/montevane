@@ -28,9 +28,9 @@ const inquirySchema = z
     contact_methods: z.array(z.enum(CONTACT_METHODS.map((m) => m.value) as [string, ...string[]])).default([]),
     payment_method: z.enum(PAYMENT_METHODS.map((m) => m.value) as [string, ...string[]]).or(z.literal("")).default(""),
   })
-  // Email always, plus a personal line (WhatsApp or Text) on the phone number.
-  .refine((v) => v.phone && v.contact_methods.some((m) => m !== "email"), {
-    message: "Please add your phone number so we can message you.",
+  // Email always; Telegram also needs the phone number.
+  .refine((v) => !v.contact_methods.includes("telegram") || !!v.phone, {
+    message: "Please add your phone number so we can message you on Telegram.",
   });
 
 export type InquiryInput = z.input<typeof inquirySchema>;
