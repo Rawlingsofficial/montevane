@@ -44,6 +44,11 @@ export const GOOGLE_SHOPPING_SKUS = [
   "MV-W1681", "MV-W1682", // Cartier Santos
   "MV-W1793", // Tudor Black Bay
   "MV-W1775", "MV-W1777", // Breitling Navitimer 8, Chronomat
+  // 2026-12-20 batch: in-stock Hermès charms and cashmere shawls + two more watches (still no Rolex, Birkin/Kelly or Baginizer)
+  "MV-H247", "MV-H252", "MV-H253", // Rodeo charms PM
+  "MV-H390", "MV-H391", "MV-H393", // cashmere shawls 140
+  "MV-W1806", // Omega Speedmaster "Green Moonshine"
+  "MV-W1816", // Panerai Luminor PAM00389
 ];
 
 export const CHANNELS: Channel[] = [
