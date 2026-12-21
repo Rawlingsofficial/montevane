@@ -541,6 +541,126 @@ export const RATGEBER: Ratgeber[] = [
     ],
   },
 
+  {
+    slug: "valentinstag-geschenke",
+    title: "Valentinstag-Geschenke von Hermès und Rolex: Ideen, die bleiben",
+    metaTitle: "Valentinstag Geschenk Luxus: Hermès & Rolex Ideen",
+    description:
+      "Twilly, Rodeo, Carré, Kelly Pochette oder eine Rolex: Geschenkideen zum Valentinstag, die lange Freude machen – mit Tipps, was zu wem passt.",
+    date: "2026-12-21",
+    intro: [
+      "Blumen verblühen, ein schönes Stück von Hermès oder eine Uhr begleitet einen über Jahre. Zum Valentinstag lohnt es sich deshalb, über ein Geschenk nachzudenken, das bleibt.",
+      "Hier finden Sie unsere Ideen – vom kleinen Seidentuch bis zur Tasche oder Uhr – und ein paar einfache Tipps, wie Sie das Richtige finden.",
+    ],
+    sections: [
+      {
+        heading: "Kleine Geschenke mit großer Wirkung",
+        blocks: [
+          {
+            list: [
+              "Ein [Twilly](/shop/twilly-scarves): das schmale Seidentuch für Tasche, Hals oder Haar. Ein schönes erstes Hermès-Geschenk.",
+              "Ein [Rodeo Charm](/shop/bag-charms): das kleine Lederpferd für die Tasche. Gerade für jemanden, der schon eine Hermès-Tasche hat.",
+              "Ein [Carré 90](/shop/scarves-shawls): das klassische Seidentuch, das man ein Leben lang trägt.",
+            ],
+          },
+          "Wenn Sie unsicher sind, wie man ein Twilly trägt, hilft unser [Ratgeber zum Twilly binden](/ratgeber/hermes-twilly-binden) – den können Sie gleich mitschicken.",
+        ],
+      },
+      {
+        heading: "Für einen ganz besonderen Valentinstag",
+        blocks: [
+          "Eine Kelly Pochette oder eine Birkin ist ein Geschenk für einen besonderen Moment. Achten Sie auf Größe und Farbe: Neutrale Töne wie Schwarz, Gold oder Etoupe passen zu fast allem. Welche Größe sinnvoll ist, erklären wir in den Ratgebern zur [Birkin](/ratgeber/birkin-kaufen) und zur [Kelly](/ratgeber/hermes-kelly-groessen).",
+          "Eine Rolex ist ebenfalls ein Geschenk fürs Leben. Für Damen sind die Datejust 31 und die Oyster Perpetual in 34 oder 36 mm sehr beliebt – mehr dazu in unserem Vergleich [Datejust oder Oyster Perpetual](/ratgeber/rolex-datejust-oder-oyster-perpetual).",
+        ],
+      },
+      {
+        heading: "So finden Sie das richtige Geschenk",
+        blocks: [
+          {
+            list: [
+              "Achten Sie auf das, was sie oder er schon trägt: Gold- oder Silbertöne, kräftige oder ruhige Farben.",
+              "Lieber ein kleineres Stück in der Lieblingsfarbe als ein großes, das nicht passt.",
+              "Bestellen Sie rechtzeitig: Wir verschicken versichert nach Deutschland, Österreich und in die Schweiz. Rechnen Sie mit einigen Tagen für Versand und Zoll.",
+              "Bewahren Sie Box und Rechnung auf – bei uns gilt ein Rückgaberecht von 14 Tagen.",
+            ],
+          },
+        ],
+      },
+    ],
+    faq: [
+      { q: "Was ist ein gutes erstes Hermès-Geschenk?", a: "Ein Twilly oder ein Rodeo Charm. Beide sind typisch Hermès, vielseitig und eine schöne Einführung in die Welt der Marke." },
+      { q: "Kommt das Geschenk rechtzeitig zum Valentinstag an?", a: "Wenn Sie Anfang Februar bestellen, in der Regel ja. Schreiben Sie uns kurz, dann bestätigen wir Ihnen den Liefertermin vor dem Kauf." },
+      { q: "Kann man ein Geschenk zurückgeben?", a: "Ja. Neue, ungetragene Stücke können Sie innerhalb von 14 Tagen kostenlos zurücksenden." },
+    ],
+    picks: { title: "Geschenkideen auf Lager", category: "twilly-scarves", inStock: true, limit: 4 },
+    shop: [
+      { label: "Jetzt auf Lager", path: "/in-stock" },
+      { label: "Hermès Twillys", path: "/shop/twilly-scarves" },
+      { label: "Hermès Bag Charms", path: "/shop/bag-charms" },
+    ],
+  },
+
+  {
+    slug: "birkin-oder-kelly",
+    title: "Birkin oder Kelly: Welche Hermès-Tasche passt zu Ihnen?",
+    metaTitle: "Birkin oder Kelly? Der Vergleich der Hermès-Ikonen",
+    description:
+      "Henkel oder Schulterriemen, lässig oder formell, 25 oder 30: Die Unterschiede zwischen Birkin und Kelly einfach erklärt – mit Tipps für die erste Hermès-Tasche.",
+    date: "2026-12-21",
+    intro: [
+      "Birkin und Kelly sind die zwei bekanntesten Taschen von Hermès. Beide werden von Hand in Frankreich gefertigt, beide sind schwer zu bekommen – und doch tragen sie sich ganz unterschiedlich.",
+      "Hier sehen Sie, was die beiden unterscheidet und welche besser zu Ihrem Alltag passt.",
+    ],
+    sections: [
+      {
+        heading: "Die Unterschiede auf einen Blick",
+        blocks: [
+          {
+            table: {
+              head: ["", "Birkin", "Kelly"],
+              rows: [
+                ["Henkel", "Zwei Henkel", "Ein Henkel"],
+                ["Schulterriemen", "Nein", "Ja, abnehmbar"],
+                ["Wirkung", "Lässiger, offener", "Strukturierter, eleganter"],
+                ["Beliebte Größen", "25, 30", "25, 28"],
+                ["Getragen", "In der Hand oder in der Armbeuge", "In der Hand, über der Schulter oder quer"],
+              ],
+            },
+          },
+        ],
+      },
+      {
+        heading: "Die Birkin: viel Platz, lässiger Stil",
+        blocks: [
+          "Die Birkin entstand 1984 und ist geräumiger als die Kelly. Man trägt sie in der Hand oder in der Armbeuge, oft mit offener Klappe. Sie passt gut, wenn Sie viel dabeihaben und einen eher entspannten Stil mögen.",
+        ],
+      },
+      {
+        heading: "Die Kelly: elegant und vielseitig",
+        blocks: [
+          "Die Kelly ist älter und wirkt formeller. Dank des Schulterriemens haben Sie die Hände frei – ein großer Vorteil im Alltag. Wer viel unterwegs ist oder die Tasche auch abends tragen möchte, ist mit der Kelly oft besser bedient.",
+        ],
+      },
+      {
+        heading: "Welche ist die richtige erste Hermès-Tasche?",
+        blocks: [
+          "Wenn Sie eine Tasche für jeden Tag suchen und gern Hände frei haben, nehmen Sie die Kelly 25 oder 28. Wenn Sie mehr Platz brauchen und eine lässigere Tasche möchten, die Birkin 25 oder 30. In neutralen Farben wie Schwarz, Gold oder Etoupe machen Sie mit beiden nichts falsch.",
+          "Mehr zu Größen und Leder finden Sie in unseren Ratgebern [Birkin kaufen](/ratgeber/birkin-kaufen) und [Kelly Größen](/ratgeber/hermes-kelly-groessen).",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Ist die Birkin oder die Kelly wertvoller?", a: "Das hängt von Größe, Leder und Farbe ab. Beide halten ihren Wert gut. Besonders gefragt sind kleine Größen und klassische Farben." },
+      { q: "Kann man eine Birkin über der Schulter tragen?", a: "Nicht wirklich, sie hat keinen Schulterriemen. Wer die Tasche umhängen möchte, wählt die Kelly." },
+      { q: "Welche Größe ist am beliebtesten?", a: "Bei beiden Modellen die 25. Sie ist kompakt, aber groß genug für das Nötigste." },
+    ],
+    picks: { title: "Birkin und Kelly auf Lager", category: "birkin-bags", inStock: true, limit: 4 },
+    shop: [
+      { label: "Hermès Birkin", path: "/shop/birkin-bags" },
+      { label: "Hermès Kelly", path: "/shop/kelly-bags" },
+    ],
+  },
+
 ];
 
 export const getRatgeber = (slug: string) => RATGEBER.find((r) => r.slug === slug);
