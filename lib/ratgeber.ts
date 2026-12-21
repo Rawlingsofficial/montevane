@@ -247,6 +247,300 @@ export const RATGEBER: Ratgeber[] = [
       { label: "Hermès Kelly Taschen", path: "/shop/kelly-bags" },
     ],
   },
+  {
+    slug: "hermes-twilly-binden",
+    title: "Hermès Twilly binden: 6 schöne Ideen für Tasche, Hals und Haar",
+    metaTitle: "Hermès Twilly binden – 6 Ideen für Tasche, Hals & Haar",
+    description:
+      "So binden Sie ein Hermès Twilly um den Henkel, als Halstuch, im Haar oder am Handgelenk. Einfache Anleitungen, Schritt für Schritt.",
+    date: "2026-12-21",
+    intro: [
+      "Ein Twilly ist das kleinste Seidentuch von Hermès: ein schmales Band aus reiner Seide, etwa 86 Zentimeter lang und 5 Zentimeter breit. Es ist schnell gebunden, passt fast überall hin und verändert einen Look mit wenig Aufwand.",
+      "Hier zeigen wir sechs Arten, ein Twilly zu tragen – von der Klassik am Taschenhenkel bis zum Haarband. Sie brauchen dafür nur ein paar Minuten und etwas Geduld beim ersten Mal.",
+    ],
+    sections: [
+      {
+        heading: "1. Um den Henkel gewickelt – der Klassiker",
+        blocks: [
+          "So kennt man das Twilly am besten: eng um den Henkel einer Birkin oder Kelly gewickelt. Das sieht schön aus und schützt das Leder vor Handcreme und Abrieb.",
+          {
+            list: [
+              "Ein Ende des Twillys am Henkelansatz einmal verknoten oder unter die erste Windung stecken.",
+              "Das Tuch in leicht überlappenden Spiralen um den Henkel wickeln, ohne zu fest zu ziehen.",
+              "Am anderen Ende mit einem kleinen Knoten oder einer Schleife abschließen.",
+            ],
+          },
+          "Bei Taschen mit zwei Henkeln, wie der Birkin, nimmt man meist ein [Twilly-Paar](/shop/twilly-scarves) – so sehen beide Seiten gleich aus.",
+        ],
+      },
+      {
+        heading: "2. Als Schleife am Henkel",
+        blocks: [
+          "Wer das Leder lieber sichtbar lässt, bindet das Twilly einfach als Schleife an den Henkel. Die Enden dürfen ruhig etwas länger hängen. Das wirkt leichter und verspielter als die Wicklung und dauert nur Sekunden.",
+        ],
+      },
+      {
+        heading: "3. Als kleines Halstuch",
+        blocks: [
+          "Ein Twilly ist lang genug für einen lockeren Knoten am Hals. Legen Sie es einmal um, binden Sie einen einfachen Knoten seitlich und lassen Sie die Enden fallen. Das passt gut zu einer weißen Bluse oder einem schlichten Pullover.",
+        ],
+      },
+      {
+        heading: "4. Im Haar",
+        blocks: [
+          "Als Haarband binden Sie das Twilly unter den Haaren durch und machen oben eine Schleife oder einen Knoten. Sehr schön ist es auch um einen Pferdeschwanz gewickelt oder in einen Zopf eingeflochten – so ist das Muster immer wieder zu sehen.",
+        ],
+      },
+      {
+        heading: "5. Am Handgelenk",
+        blocks: [
+          "Zwei-, dreimal um das Handgelenk gewickelt und mit einem kleinen Knoten geschlossen, wird das Twilly zum Armband. Das ist eine schöne Idee für den Sommer oder zu einer schlichten Uhr.",
+        ],
+      },
+      {
+        heading: "6. Als Gürtel oder am Hut",
+        blocks: [
+          "Zwei Twillys aneinander geknotet ergeben einen leichten Gürtel für Jeans oder ein Sommerkleid. Und um einen Strohhut gebunden, wird aus dem Twilly ein Hutband.",
+        ],
+      },
+      {
+        heading: "Pflege: So bleibt die Seide schön",
+        blocks: [
+          {
+            list: [
+              "Nicht in der Maschine waschen. Flecken am besten von einer guten Reinigung entfernen lassen.",
+              "Nach dem Tragen locker aufrollen statt knicken – so entstehen keine Falten.",
+              "Nicht zu lange in der prallen Sonne lassen, damit die Farben frisch bleiben.",
+            ],
+          },
+        ],
+      },
+    ],
+    faq: [
+      { q: "Wie groß ist ein Hermès Twilly?", a: "Ein Twilly ist etwa 86 Zentimeter lang und 5 Zentimeter breit und besteht aus reiner Seide." },
+      { q: "Braucht man für eine Birkin ein oder zwei Twillys?", a: "Für eine Birkin nimmt man meist zwei, eins pro Henkel. Bei der Kelly mit nur einem Henkel reicht ein Twilly." },
+      { q: "Schadet ein Twilly dem Henkel?", a: "Nein, im Gegenteil: Es schützt das Leder vor Handcreme und Abrieb. Wickeln Sie es nur nicht zu fest, damit der Henkel seine Form behält." },
+    ],
+    picks: { title: "Twillys auf Lager", category: "twilly-scarves", inStock: true, limit: 4 },
+    shop: [
+      { label: "Alle Hermès Twillys", path: "/shop/twilly-scarves" },
+      { label: "Jetzt auf Lager", path: "/in-stock" },
+    ],
+  },
+
+  {
+    slug: "hermes-carre-tragen",
+    title: "Hermès Carré tragen: So binden Sie das Seidentuch",
+    metaTitle: "Hermès Carré 90 tragen & binden – einfache Ideen",
+    description:
+      "Carré 45, 90 oder Kaschmirschal 140: welche Größe wofür, und fünf einfache Arten, ein Hermès Seidentuch zu binden.",
+    date: "2026-12-21",
+    intro: [
+      "Das Carré ist das berühmteste Tuch von Hermès. Das erste kam 1937 heraus, und bis heute entstehen jedes Jahr neue Motive. Jedes Carré ist aus Seidentwill, die Kanten werden von Hand gerollt und genäht.",
+      "Viele Carrés landen nach dem Kauf in der Schublade, weil man nicht genau weiß, wie man sie trägt. Dabei geht es ganz einfach. Hier finden Sie die wichtigsten Größen und fünf Ideen für jeden Tag.",
+    ],
+    sections: [
+      {
+        heading: "Welche Größe wofür?",
+        blocks: [
+          {
+            table: {
+              head: ["Größe", "Maße", "Gut für"],
+              rows: [
+                ["Carré 45", "45 × 45 cm", "Hals, Handgelenk, Tasche, Haar"],
+                ["Carré 70", "70 × 70 cm", "Hals, als kleines Dreieckstuch"],
+                ["Carré 90", "90 × 90 cm", "Der Klassiker: Hals, Schultern, Gürtel, Top"],
+                ["Schal 140", "140 × 140 cm", "Aus Kaschmir und Seide, warm, als Umschlagtuch"],
+              ],
+            },
+          },
+          "Wer nur ein Tuch haben möchte, ist mit dem [Carré 90](/shop/scarves-shawls) am besten bedient – es lässt sich auf die meisten Arten binden.",
+        ],
+      },
+      {
+        heading: "1. Klassisch als Dreieck",
+        blocks: [
+          "Das Tuch diagonal zu einem Dreieck falten, über die Schultern legen und die Enden vorne locker verknoten oder einfach hängen lassen. Das ist die einfachste Art und wirkt immer elegant.",
+        ],
+      },
+      {
+        heading: "2. Als schmaler Schal",
+        blocks: [
+          "Das Carré zum Dreieck falten und dann von der Spitze her zu einem breiten Band falten. Einmal um den Hals legen und seitlich verknoten. So bleibt das Motiv gut sichtbar, und das Tuch rutscht nicht.",
+        ],
+      },
+      {
+        heading: "3. Als Gürtel",
+        blocks: [
+          "Zu einem schmalen Band gefaltet, wird das Carré 90 zum Gürtel. Durch die Schlaufen der Jeans ziehen und seitlich verknoten – ein schöner Farbtupfer zu einem schlichten Outfit.",
+        ],
+      },
+      {
+        heading: "4. An der Tasche",
+        blocks: [
+          "Ein Carré 45 sieht auch an der Tasche schön aus. Einfach zum Band falten und als Schleife an den Henkel binden. Für den Henkel selbst eignet sich ein [Twilly](/ratgeber/hermes-twilly-binden) besser.",
+        ],
+      },
+      {
+        heading: "5. Als Turban oder Haarband",
+        blocks: [
+          "Zum Band gefaltet und im Nacken verknotet, wird das Carré zum Haarband. Für den Sommer kann man es auch als Turban binden – ideal am Strand oder an windigen Tagen.",
+        ],
+      },
+      {
+        heading: "Für den Winter: der Kaschmirschal 140",
+        blocks: [
+          "Der große Schal 140 aus Kaschmir und Seide ist weich, leicht und trotzdem warm. Man trägt ihn als Dreieck über dem Mantel oder einfach locker um die Schultern. Er ist eines der schönsten Geschenke, die Hermès macht.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Wie erkenne ich ein echtes Hermès Carré?", a: "Achten Sie auf die von Hand gerollten Kanten, die nach außen zeigen, auf ein klares, sauberes Druckbild und auf den Hermès-Schriftzug im Motiv. Am sichersten kaufen Sie bei einem Händler, der jedes Tuch prüft." },
+      { q: "Kann man ein Hermès Carré waschen?", a: "Besser nicht selbst. Lassen Sie das Tuch bei Bedarf von einer guten Reinigung säubern, die Erfahrung mit Seide hat." },
+      { q: "Was ist der Unterschied zwischen Carré und Schal 140?", a: "Das Carré ist aus reiner Seide, der Schal 140 meist aus Kaschmir und Seide. Er ist größer, wärmer und wird eher wie ein Umschlagtuch getragen." },
+    ],
+    picks: { title: "Tücher und Schals auf Lager", category: "scarves-shawls", inStock: true, limit: 4 },
+    shop: [
+      { label: "Alle Hermès Tücher und Schals", path: "/shop/scarves-shawls" },
+      { label: "Jetzt auf Lager", path: "/in-stock" },
+    ],
+  },
+
+  {
+    slug: "hermes-rodeo-charm",
+    title: "Hermès Rodeo Charm: Größen, Farben und wie man ihn trägt",
+    metaTitle: "Hermès Rodeo Charm – Größen PM, MM, GM & Tipps",
+    description:
+      "Der Rodeo ist der bekannteste Taschenanhänger von Hermès. Welche Größe zu welcher Tasche passt, woran man das Original erkennt und wie man ihn befestigt.",
+    date: "2026-12-21",
+    intro: [
+      "Das kleine Lederpferd ist längst ein eigenes Sammlerstück. Der Rodeo wird aus weichem Milo-Lammleder gefertigt, und jedes Modell kombiniert mehrere Farben – an Körper, Mähne und kleinem Sattel.",
+      "Weil Hermès den Rodeo in den Boutiquen nur in kleinen Stückzahlen anbietet, ist er oft schwer zu bekommen. Hier erfahren Sie, welche Größe zu Ihrer Tasche passt und worauf Sie achten sollten.",
+    ],
+    sections: [
+      {
+        heading: "Die drei Größen",
+        blocks: [
+          {
+            list: [
+              "PM (petit modèle): die kleinste Größe. Passt gut zu Birkin 25, Kelly 25 und kleineren Taschen.",
+              "MM (moyen modèle): die mittlere Größe, schön an einer Birkin 30 oder Kelly 28.",
+              "GM (grand modèle): die große Version, eher für große Taschen oder als Dekostück.",
+            ],
+          },
+          "Im Zweifel ist der PM die vielseitigste Wahl. Er wirkt an fast jeder Tasche stimmig und lenkt nicht zu sehr ab.",
+        ],
+      },
+      {
+        heading: "Besondere Modelle",
+        blocks: [
+          "Neben dem klassischen Rodeo gibt es Sondermodelle, zum Beispiel den Pégase mit Flügeln aus Leder. Jede Saison bringt außerdem neue Farbkombinationen. Gerade die seltenen Farben sind bei Sammlerinnen sehr gefragt.",
+        ],
+      },
+      {
+        heading: "So befestigen Sie den Rodeo",
+        blocks: [
+          "Der Rodeo hat eine Lederschlaufe. Legen Sie die Schlaufe um den Henkel, ziehen Sie das Pferd hindurch und rücken Sie es zurecht. An der Birkin sitzt er meist am Henkel auf der Seite, die man beim Tragen sieht.",
+          "Ein kleiner Tipp: Kombinieren Sie den Rodeo mit einem [Twilly](/ratgeber/hermes-twilly-binden) in einer passenden Farbe – so wirkt die Tasche ganz persönlich.",
+        ],
+      },
+      {
+        heading: "Woran Sie ein Original erkennen",
+        blocks: [
+          {
+            list: [
+              "Sauber genähte Kanten und weiches, gleichmäßiges Lammleder.",
+              "Eine klare Hermès-Prägung an der vorgesehenen Stelle.",
+              "Die Original-Box und das passende Etikett.",
+            ],
+          },
+          "Wie bei jeder Hermès-Ware gilt: Ein ungewöhnlich niedriger Preis ist das deutlichste Warnzeichen. Wir prüfen jeden Anhänger vor dem Versand von Hand.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Welche Rodeo-Größe passt zur Birkin 25?", a: "Am besten der PM. Er ist klein genug, um die Tasche nicht zu überladen." },
+      { q: "Aus welchem Leder ist der Rodeo?", a: "Der Rodeo ist aus Milo-Lammleder. Es ist weich und fein, sollte aber vor Wasser und Kratzern geschützt werden." },
+      { q: "Ist ein Rodeo ein gutes Geschenk?", a: "Ja, sehr. Er ist eines der beliebtesten Hermès-Geschenke, gerade für Menschen, die schon eine Hermès-Tasche besitzen." },
+    ],
+    picks: { title: "Rodeo Charms auf Lager", category: "bag-charms", inStock: true, limit: 4 },
+    shop: [
+      { label: "Alle Hermès Bag Charms", path: "/shop/bag-charms" },
+      { label: "Jetzt auf Lager", path: "/in-stock" },
+    ],
+  },
+
+  {
+    slug: "rolex-datejust-oder-oyster-perpetual",
+    title: "Rolex Datejust oder Oyster Perpetual: Welche passt zu Ihnen?",
+    metaTitle: "Rolex Datejust oder Oyster Perpetual? Der Vergleich",
+    description:
+      "Datum oder nicht, glatte oder geriffelte Lünette, 36 oder 41 mm: Die Unterschiede zwischen Datejust und Oyster Perpetual einfach erklärt.",
+    date: "2026-12-21",
+    intro: [
+      "Datejust und Oyster Perpetual sind die zwei Rolex-Modelle, mit denen viele ihre erste Rolex kaufen. Beide sind robust, zeitlos und für jeden Tag gemacht. Und doch sind sie ziemlich verschieden.",
+      "In diesem Vergleich sehen Sie auf einen Blick, was die beiden unterscheidet – und welche Uhr besser zu Ihnen passt.",
+    ],
+    sections: [
+      {
+        heading: "Der Vergleich auf einen Blick",
+        blocks: [
+          {
+            table: {
+              head: ["", "Oyster Perpetual", "Datejust"],
+              rows: [
+                ["Datum", "Nein", "Ja, bei 3 Uhr mit Lupe"],
+                ["Lünette", "Glatt", "Glatt oder geriffelt"],
+                ["Größen", "28, 31, 34, 36, 41 mm", "28, 31, 36, 41 mm"],
+                ["Armband", "Oyster", "Oyster oder Jubilé"],
+                ["Wirkung", "Schlicht, sportlich, farbig", "Klassisch, elegant"],
+                ["Wasserdicht", "100 m", "100 m"],
+              ],
+            },
+          },
+        ],
+      },
+      {
+        heading: "Oyster Perpetual: die reine Rolex",
+        blocks: [
+          "Die Oyster Perpetual ist die schlichteste Rolex. Kein Datum, keine Lupe, eine glatte Lünette – nur Zeit. Gerade das macht sie so beliebt. Dazu kommen kräftige Zifferblattfarben wie Grün, Türkis oder Pistazie, die der Uhr viel Charakter geben.",
+          "Sie ist ideal, wenn Sie eine klare, sportliche Uhr suchen, die zu Jeans genauso passt wie zum Anzug.",
+        ],
+      },
+      {
+        heading: "Datejust: der Klassiker mit Datum",
+        blocks: [
+          "Die Datejust gibt es seit 1945. Typisch sind das Datum bei 3 Uhr unter der Zykloplupe und die vielen Kombinationen: glatte oder geriffelte Lünette aus Weißgold, Oyster- oder Jubilé-Band, Zifferblätter mit Indizes, römischen Ziffern oder Diamanten.",
+          "Sie ist die richtige Wahl, wenn Sie das Datum im Alltag nutzen und eine etwas elegantere Uhr möchten.",
+        ],
+      },
+      {
+        heading: "36 oder 41 Millimeter?",
+        blocks: [
+          "Bei beiden Modellen sind 36 und 41 Millimeter die gefragtesten Größen. Die 36 mm ist die klassische Größe und passt an fast jedes Handgelenk. Die 41 mm wirkt moderner und präsenter, vor allem an einem kräftigeren Handgelenk.",
+          "Ein einfacher Test: Ragen die Bandansätze über Ihr Handgelenk hinaus, ist die Uhr zu groß.",
+        ],
+      },
+      {
+        heading: "Unser Fazit",
+        blocks: [
+          "Wenn Sie es schlicht und farbig mögen, nehmen Sie die Oyster Perpetual. Wenn Sie ein Datum möchten und eine Uhr, die zu jedem Anlass passt, die Datejust. Beide behalten ihren Wert gut und begleiten Sie viele Jahre.",
+          "Alle unsere Rolex-Uhren werden vor dem Versand von Uhrenspezialisten geprüft – [hier finden Sie alle Modelle](/shop/watches/rolex).",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Ist die Oyster Perpetual günstiger als die Datejust?", a: "Ja, in der Regel ist die Oyster Perpetual das günstigere Modell. Bei der Datejust steigt der Preis mit Weißgold-Lünette, Jubilé-Band oder Diamant-Zifferblatt." },
+      { q: "Kann man die Datejust und die Oyster Perpetual jeden Tag tragen?", a: "Ja. Beide sind bis 100 Meter wasserdicht und robust genug für den Alltag." },
+      { q: "Welche Größe ist für Damen beliebt?", a: "Viele Damen wählen 31 oder 36 mm. Die 36 mm wird heute von Damen und Herren gleichermaßen getragen." },
+    ],
+    picks: { title: "Rolex auf Lager", brand: "rolex", nameMatches: ["Datejust", "Oyster Perpetual"], inStock: true, limit: 4 },
+    shop: [
+      { label: "Alle Rolex-Uhren", path: "/shop/watches/rolex" },
+      { label: "Jetzt auf Lager", path: "/in-stock" },
+    ],
+  },
+
 ];
 
 export const getRatgeber = (slug: string) => RATGEBER.find((r) => r.slug === slug);
