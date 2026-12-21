@@ -26,7 +26,7 @@ import { facetsFor } from "@/lib/catalog/facets";
 import { SECURE_COURIER_FROM, shippingRates } from "@/lib/catalog/shipping";
 import { groupSpecs } from "@/lib/catalog/spec-groups";
 import { BRAND_SUBCATEGORIES, JEWELRY_TYPES } from "@/lib/catalog/taxonomy";
-import { getContactChannels, getProduct, getProducts } from "@/lib/data/catalog";
+import { getContactChannels, getNeighbourProducts, getProduct, getProducts } from "@/lib/data/catalog";
 import { fmt, getDictionary, localePath } from "@/lib/i18n";
 import { resolveLocale } from "@/lib/i18n/server";
 import { absoluteUrl, pageMetadata } from "@/lib/seo/metadata";
@@ -93,12 +93,14 @@ export default async function ProductPage({ params }: Props) {
   const hasWhatsApp = channels.whatsappLines.length > 0;
   const shipsBy = shipsByDate(locale);
 
-  // Similar: same house in the same category first (a Daytona shows Rolex), then the category.
-  const [sameBrand, sameCategory] = await Promise.all([
-    getProducts({ category: product.categorySlug, brand: product.brandSlug, excludeSlug: product.slug, limit: 8 }, locale),
+  // Similar: this piece's neighbours in its house's listing (a Daytona shows the Rolex around it), so
+  // every product links to different pieces and the whole catalogue can be reached; topped up from
+  // the category when a house has few pieces.
+  const [neighbours, sameCategory] = await Promise.all([
+    getNeighbourProducts(product, 4, locale),
     getProducts({ category: product.categorySlug, excludeSlug: product.slug, limit: 8 }, locale),
   ]);
-  const similar = [...sameBrand, ...sameCategory.filter((p) => !sameBrand.some((b) => b.slug === p.slug))].slice(0, 8);
+  const similar = [...neighbours, ...sameCategory.filter((p) => !neighbours.some((b) => b.slug === p.slug))].slice(0, 8);
 
   // Imported watches and jewelry carry full spec sheets; other pieces use the generic fields.
   const specRows = (

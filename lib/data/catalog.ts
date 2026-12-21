@@ -264,6 +264,35 @@ export async function getProductPage(filter: ProductFilter, page: number, locale
   return { products, total, page, pages };
 }
 
+/**
+ * The pieces just before and after this one in its brand's listing order (newest first, then slug),
+ * wrapping round at the ends. Every product page links to its neighbours, so a crawler that reaches
+ * any one product can walk the whole brand, instead of every page linking the same top 8.
+ */
+export async function getNeighbourProducts(
+  product: { slug: string; brandSlug: string; categorySlug: string },
+  perSide: number,
+  locale: Locale = DEFAULT_LOCALE
+): Promise<StoreProduct[]> {
+  const scope = and(eq(p.brandSlug, product.brandSlug), eq(p.categorySlug, product.categorySlug), ne(p.slug, product.slug));
+  const at = sql`(select ${p.createdAt} from ${p} where ${p.slug} = ${product.slug})`;
+  const after = sql`(${p.createdAt} < ${at} or (${p.createdAt} = ${at} and ${p.slug} > ${product.slug}))`;
+  const before = sql`(${p.createdAt} > ${at} or (${p.createdAt} = ${at} and ${p.slug} < ${product.slug}))`;
+  const [next, prev] = await Promise.all([
+    selectProducts(and(scope, after)).orderBy(desc(p.createdAt), asc(p.slug)).limit(perSide),
+    selectProducts(and(scope, before)).orderBy(asc(p.createdAt), desc(p.slug)).limit(perSide),
+  ]);
+  // Wrap round so the first and last pieces of a brand still get a full set of neighbours.
+  const [head, tail] = await Promise.all([
+    next.length < perSide ? selectProducts(scope).orderBy(desc(p.createdAt), asc(p.slug)).limit(perSide - next.length) : [],
+    prev.length < perSide ? selectProducts(scope).orderBy(asc(p.createdAt), desc(p.slug)).limit(perSide - prev.length) : [],
+  ]);
+  const seen = new Set<string>();
+  return [...prev.reverse(), ...tail.reverse(), ...next, ...head]
+    .filter((row) => !seen.has(row.slug) && seen.add(row.slug))
+    .map((row) => toStoreProduct(row, locale));
+}
+
 export async function getProduct(slug: string, locale: Locale = DEFAULT_LOCALE): Promise<StoreProduct | null> {
   const [row] = await selectProducts(eq(p.slug, slug)).limit(1);
   return row ? toStoreProduct(row, locale) : null;
