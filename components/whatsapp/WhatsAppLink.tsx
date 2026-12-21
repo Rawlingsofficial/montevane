@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import { track } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 import { waHref } from "@/lib/whatsapp";
 
@@ -10,13 +9,11 @@ export type WhatsAppLine = { label: string; number: string };
 
 /**
  * Opens WhatsApp with a pre-filled message. One number: a plain link. Several:
- * a short list to pick from. Every click is sent to GA4 as `whatsapp_click`.
+ * a short list to pick from.
  */
 export function WhatsAppLink({
   lines,
   message,
-  location,
-  itemId,
   chooseLabel,
   className,
   menuClassName,
@@ -25,8 +22,8 @@ export function WhatsAppLink({
 }: {
   lines: WhatsAppLine[];
   message: string;
-  /** Where the click happened, e.g. "header", "product", "float". */
-  location: string;
+  /** Where the link sits, e.g. "header", "product", "float" (no longer tracked). */
+  location?: string;
   itemId?: string;
   chooseLabel: string;
   className?: string;
@@ -52,11 +49,10 @@ export function WhatsAppLink({
   }, [open]);
 
   if (!lines.length) return null;
-  const onClick = (line: WhatsAppLine) => track("whatsapp_click", { location, item_id: itemId, line: line.label });
 
   if (lines.length === 1) {
     return (
-      <a href={waHref(lines[0].number, message)} target="_blank" rel="noopener noreferrer" aria-label={ariaLabel} onClick={() => onClick(lines[0])} className={className}>
+      <a href={waHref(lines[0].number, message)} target="_blank" rel="noopener noreferrer" aria-label={ariaLabel} className={className}>
         {children}
       </a>
     );
@@ -76,10 +72,7 @@ export function WhatsAppLink({
               href={waHref(line.number, message)}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => {
-                onClick(line);
-                setOpen(false);
-              }}
+              onClick={() => setOpen(false)}
               className="flex min-h-11 items-center justify-between gap-6 px-4 text-sm normal-case tracking-normal hover:bg-[var(--ivory)]"
             >
               <span>{line.label}</span>

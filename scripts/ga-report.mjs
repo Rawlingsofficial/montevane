@@ -44,7 +44,7 @@ async function token() {
 }
 
 const M = (...n) => n.map((name) => ({ name }));
-const LEADS = ["generate_lead", "whatsapp_click", "join_waitlist", "sign_up", "add_to_wishlist"];
+const LEADS = ["generate_lead", "contact_click", "begin_inquiry", "join_waitlist", "sign_up", "add_to_wishlist"];
 const reports = {
   overview: { metrics: M("activeUsers", "newUsers", "sessions", "engagedSessions", "engagementRate", "averageSessionDuration", "screenPageViews") },
   daily: { dimensions: M("date"), metrics: M("activeUsers", "sessions", "screenPageViews"), orderBys: [{ dimension: { dimensionName: "date" } }] },

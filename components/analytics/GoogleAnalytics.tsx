@@ -8,6 +8,8 @@ import Script from "next/script";
  * - GA starts on the visitor's first scroll / tap / key press, or after 8 s on the page.
  *   Data-centre bots load a page and leave, so they are never counted. The landing URL
  *   and referrer are captured at page load, so UTM tags and the source stay correct.
+ * - Contact taps are events: contact_click (method email | telegram) on any mailto: or
+ *   t.me link, begin_inquiry when an "Enquire / Buy now" panel is opened.
  * - Visiting any page with ?internal=1 marks this browser as staff (traffic_type=internal,
  *   excluded by the GA "Internal traffic" data filter); ?internal=0 undoes it.
  */
@@ -26,6 +28,11 @@ window.gtag=gtag;gtag("js",new Date());
 var cfg={page_location:href,page_referrer:ref};if(internal)cfg.traffic_type="internal";
 gtag("config","${id}",cfg);
 var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=${id}";document.head.appendChild(s)}
+function ev(name,p){if(window.gtag)window.gtag("event",name,p)}
+addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";
+if(/^mailto:/i.test(h))ev("contact_click",{method:"email",page:location.pathname});
+else if(/^https?:\\/\\/(t\\.me|telegram\\.me)\\//i.test(h))ev("contact_click",{method:"telegram",page:location.pathname});
+else if(h==="#inquire")ev("begin_inquiry",{page:location.pathname})},true);
 evs.forEach(function(e){addEventListener(e,start,{capture:true,passive:true})});
 timer=setTimeout(start,8000)})();`;
   return (
