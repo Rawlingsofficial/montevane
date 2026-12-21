@@ -43,12 +43,19 @@ export function watch(p) {
   const cond = conditionDe(p);
   const y = spec(p, "Year") || /\b(20\d{2})\b/.exec(p.name)?.[1] || "";
   const ref = spec(p, "Reference") || p.facets?.reference || "";
+  // Written like a person would say it, not as a list of fields:
+  // "Die Rolex Datejust 36 126200 hat ein 36-mm-Gehäuse aus Edelstahl und ein Zifferblatt in Grün mit Indizes. Getragen wird sie am Jubilé-Band."
+  const title = `${p.brandName} ${headClean}${nickname ? ` „${nickname}“` : ""}${ref && !headClean.includes(ref) ? ` (Ref. ${ref})` : ""}`;
+  const sizeWord = /^\d+(?:[.,]\d+)? mm$/.test(size) ? `${size.replace(" ", "-")}-Gehäuse` : size ? `Gehäuse von ${size}` : "Gehäuse";
+  const caseBit = size || mat ? `ein ${sizeWord}${mat ? ` aus ${mat.replace(/ & /g, " und ")}` : ""}` : "";
+  const hasParts = caseBit || dialInfo;
+  const straps = features.filter((f) => /(band|armband|kautschuk|lederband|strap)$/i.test(f));
+  const others = features.filter((f) => !straps.includes(f));
   const intro = para(
-    `${p.brandName} ${headClean}${nickname ? ` „${nickname}“` : ""}${ref && !headClean.includes(ref) ? ` (Referenz ${ref})` : ""}`,
-    mat || size ? `Das Gehäuse${size ? ` misst ${size}` : ""}${mat ? `${size ? " und ist aus" : " ist aus"} ${mat}` : ""}${mat ? "" : ""}` : "",
-    dialInfo ? `Dazu kommt ${dialInfo.text}` : "",
-    features.length ? `Besonderheiten: ${listDe(features)}` : "",
-    y ? `Jahrgang ${y}` : ""
+    hasParts ? `Die ${title} hat ${listDe([caseBit, dialInfo?.text].filter(Boolean))}` : `Die ${title}`,
+    straps.length ? `Getragen wird sie am ${straps[0]}` : "",
+    others.length ? `${others.length === 1 ? "Ein besonderes Detail" : "Besondere Details"}: ${listDe(others)}` : "",
+    y ? `Die Uhr stammt aus dem Jahr ${y}` : ""
   );
   const family = modelPara(`${p.facets?.model ?? ""} ${head}`);
   const description = [

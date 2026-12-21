@@ -64,6 +64,8 @@ const nextConfig: NextConfig = {
       { source: "/:locale(uz)?/ratgeber", destination: "/de/ratgeber", permanent: true },
       // Common guesses for the contact page.
       { source: "/contact-us", destination: "/contact", permanent: true },
+      { source: "/impressum", destination: "/de/legal", permanent: true },
+      { source: "/:locale(de|uz)/impressum", destination: "/de/legal", permanent: true },
       { source: "/:locale(de|uz)/contact-us", destination: "/:locale/contact", permanent: true },
       ...MOVED.flatMap(([from, to]) => [
         { source: from, destination: to, permanent: true },

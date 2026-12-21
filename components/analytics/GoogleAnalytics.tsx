@@ -1,5 +1,7 @@
 import Script from "next/script";
 
+import { CONSENT_KEY, EUROPE_TZ_SOURCE } from "@/lib/consent";
+
 /**
  * GA4, loaded only when NEXT_PUBLIC_GA_ID is set (e.g. G-XXXXXXX).
  *
@@ -8,6 +10,8 @@ import Script from "next/script";
  * - GA starts on the visitor's first scroll / tap / key press, or after 8 s on the page.
  *   Data-centre bots load a page and leave, so they are never counted. The landing URL
  *   and referrer are captured at page load, so UTM tags and the source stay correct.
+ * - Visitors in Europe (browser time zone) are asked first (components/consent/CookieBanner):
+ *   GA only loads after they accept. window.mvStartGA / mvStopGA are called by the banner.
  * - Contact taps are events: contact_click (method email | telegram) on any mailto: or
  *   t.me link, begin_inquiry when an "Enquire / Buy now" panel is opened.
  * - Visiting any page with ?internal=1 marks this browser as staff (traffic_type=internal,
@@ -33,8 +37,13 @@ addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.
 if(/^mailto:/i.test(h))ev("contact_click",{method:"email",page:location.pathname});
 else if(/^https?:\\/\\/(t\\.me|telegram\\.me)\\//i.test(h))ev("contact_click",{method:"telegram",page:location.pathname});
 else if(h==="#inquire")ev("begin_inquiry",{page:location.pathname})},true);
-evs.forEach(function(e){addEventListener(e,start,{capture:true,passive:true})});
-timer=setTimeout(start,8000)})();`;
+function arm(){evs.forEach(function(e){addEventListener(e,start,{capture:true,passive:true})});timer=setTimeout(start,8000)}
+var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+var consent=null;try{consent=localStorage.getItem("${CONSENT_KEY}")}catch(e){}
+var eu=new RegExp(${JSON.stringify(EUROPE_TZ_SOURCE)}).test(tz);
+window.mvStartGA=function(){window["ga-disable-${id}"]=false;start()};
+window.mvStopGA=function(){window["ga-disable-${id}"]=true;document.cookie.split(";").forEach(function(c){var k=c.split("=")[0].trim();if(/^_ga/.test(k))[location.hostname,"."+location.hostname.replace(/^www\\./,"")].forEach(function(d){document.cookie=k+"=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain="+d})})};
+if(!eu||consent==="granted")arm()})();`;
   return (
     <Script id="ga4" strategy="afterInteractive">
       {code}

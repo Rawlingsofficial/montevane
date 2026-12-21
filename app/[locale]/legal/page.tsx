@@ -21,6 +21,11 @@ export default async function LegalPage({ params }: PageProps<"/[locale]/legal">
   const l = LEGAL[locale];
   const channels = await getContactChannels();
   const href = (path: string) => localePath(locale, path);
+  const contacts = [
+    channels.email && { label: channels.email, href: `mailto:${channels.email}` },
+    channels.telegram && { label: `Telegram @${channels.telegram.replace(/^@/, "")}`, href: `https://t.me/${channels.telegram.replace(/^@/, "")}` },
+    channels.phone && { label: channels.phone, href: `tel:${channels.phone.replace(/[^\d+]/g, "")}` },
+  ].filter((c): c is { label: string; href: string } => Boolean(c));
 
   const policies = [
     { label: l.policies.authenticity, href: href("/authenticity") },
@@ -36,6 +41,7 @@ export default async function LegalPage({ params }: PageProps<"/[locale]/legal">
         <section>
           <h2 className="text-xl text-foreground">{l.companyTitle}</h2>
           <p className="mt-3">{l.companyBody}</p>
+          {l.lawNote && <p className="mt-4 text-sm text-foreground/60">{l.lawNote}</p>}
           <address className="mt-4 not-italic">
             <span className="text-foreground">{LEGAL_NAME}</span>
             <br />
@@ -43,25 +49,29 @@ export default async function LegalPage({ params }: PageProps<"/[locale]/legal">
             <br />
             {cityLine(STORE_ADDRESS)}
             <br />
-            {STORE_ADDRESS.countryName}
+            {locale === "de" ? "USA" : STORE_ADDRESS.countryName}
           </address>
-          {(channels.phone || channels.email) && (
+          {contacts.length > 0 && (
             <p className="mt-4">
               {l.contactLabel}:{" "}
-              {channels.phone && (
-                <a href={`tel:${channels.phone.replace(/[^\d+]/g, "")}`} className="underline underline-offset-4">
-                  {channels.phone}
-                </a>
-              )}
-              {channels.phone && channels.email && " · "}
-              {channels.email && (
-                <a href={`mailto:${channels.email}`} className="underline underline-offset-4">
-                  {channels.email}
-                </a>
-              )}
+              {contacts.map((c, i) => (
+                <span key={c.href}>
+                  {i > 0 && " · "}
+                  <a href={c.href} className="underline underline-offset-4">
+                    {c.label}
+                  </a>
+                </span>
+              ))}
             </p>
           )}
         </section>
+
+        {l.disputeTitle && (
+          <section>
+            <h2 className="text-xl text-foreground">{l.disputeTitle}</h2>
+            <p className="mt-3">{l.disputeBody}</p>
+          </section>
+        )}
 
         <section>
           <h2 className="text-xl text-foreground">{l.policiesTitle}</h2>

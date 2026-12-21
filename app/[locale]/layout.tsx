@@ -5,6 +5,7 @@ import Script from "next/script";
 import "../globals.css";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { CURRENCY_SCRIPT } from "@/components/common/CurrencySwitch";
+import { CookieBanner } from "@/components/consent/CookieBanner";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -85,6 +86,7 @@ export default async function StoreLayout({ children, params }: LayoutProps<"/[l
         <JsonLd data={[organizationLd(channels), websiteLd(locale)]} />
         <InAppWhatsApp />
         <GoogleAnalytics />
+        <CookieBanner locale={locale} />
       </body>
     </html>
   );

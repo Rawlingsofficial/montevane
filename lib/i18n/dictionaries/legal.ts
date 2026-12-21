@@ -10,6 +10,10 @@ type Legal = {
   companyTitle: string;
   companyBody: string;
   contactLabel: string;
+  /** Line above the address, e.g. "Angaben gemäß § 5 DDG" (German Impressum). */
+  lawNote?: string;
+  disputeTitle?: string;
+  disputeBody?: string;
   policiesTitle: string;
   policies: { authenticity: string; payment: string; privacy: string; contact: string };
 };
@@ -32,8 +36,11 @@ export const LEGAL: Record<Locale, Legal> = {
     metaDescription: "Montévane wird von der Montevane LLC betrieben, 4000 NE 1st Avenue, Miami, FL 33137, USA.",
     title: "Impressum",
     companyTitle: "Unternehmen",
-    companyBody: "Diese Website und die Boutique Montévane werden von der Montevane LLC betrieben.",
+    companyBody: "Diese Website und die Boutique Montévane werden von der Montevane LLC betrieben, einer Gesellschaft mit beschränkter Haftung nach dem Recht des US-Bundesstaats Florida.",
     contactLabel: "Kontakt",
+    lawNote: "Angaben gemäß § 5 DDG",
+    disputeTitle: "Verbraucherstreitbeilegung",
+    disputeBody: "Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Wenn etwas nicht passt, schreiben Sie uns einfach – wir finden gemeinsam eine Lösung.",
     policiesTitle: "Unsere Richtlinien",
     policies: { authenticity: "Echtheitsgarantie", payment: "Zahlung, Versand & Rückgabe", privacy: "Datenschutz", contact: "Kontakt" },
   },

@@ -8,6 +8,7 @@ import { LEGAL_NAME, SITE_NAME, STORE_LOCATIONS, cityLine } from "@/lib/constant
 import { getCategories, type ContactChannels } from "@/lib/data/catalog";
 import { getDictionary, localePath, type Locale } from "@/lib/i18n";
 import { LEGAL } from "@/lib/i18n/dictionaries/legal";
+import { CookieSettingsLink } from "@/components/consent/CookieBanner";
 import { LOGO } from "@/lib/images";
 
 const ICON = "size-[18px]";
@@ -162,6 +163,8 @@ export async function Footer({ locale, channels }: { locale: Locale; channels: C
           <PaymentMethods label={t.ui.weAccept} tone="dark" />
           <p className="text-xs text-white/50">
             © {new Date().getFullYear()} {LEGAL_NAME}. {t.footer.rights}
+            {" · "}
+            <CookieSettingsLink label={COOKIE_SETTINGS[locale]} />
           </p>
         </div>
       </div>
@@ -185,3 +188,5 @@ function FooterList({ title, links }: { title: string; links: { label: string; h
     </div>
   );
 }
+
+const COOKIE_SETTINGS = { en: "Cookie settings", de: "Cookie-Einstellungen", uz: "Cookie sozlamalari" } as const;

@@ -210,8 +210,8 @@ export function bag(p) {
   const y = year(p);
   const stamp = dateStamp(p);
   const intro = para(
-    `Hermès ${head}${colour ? ` in der Farbe ${colour}` : ""}${leather ? `, gefertigt aus ${leatherAus(leather[1], finish)}` : ""}${hw ? `, mit ${hw[2]}` : ""}`,
-    y ? `Jahrgang ${y}${stamp ? ` (Datumsstempel ${stamp.replace(/\s*\(\d{4}\)/, "")})` : ""}` : ""
+    `Hermès ${head}${colour ? ` in ${leather ? colour.replace(new RegExp(`\\s*${leather[1]}\\s*`, "i"), " ").trim() || colour : colour}` : ""}${leather ? ` aus ${leatherAus(leather[1], finish)}` : ""}${hw ? `, mit ${hw[2]}` : ""}`,
+    y ? `Die Tasche stammt aus dem Jahr ${y}${stamp ? ` (Datumsstempel ${stamp.replace(/\s*\(\d{4}\)/, "")})` : ""}` : ""
   );
   const sizeKey = model.key === "kelly-mini" || !["birkin", "kelly"].includes(model.key) ? model.key : `${model.key}-${size}`;
   const story = [MODEL_TEXT[model.key.startsWith("kelly") ? "kelly" : model.key] ?? "", SIZE_TEXT[sizeKey] ?? ""].filter(Boolean).join(" ");
